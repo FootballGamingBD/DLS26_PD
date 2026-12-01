@@ -1,1 +1,32 @@
-[{}]
+[
+{
+  "id": "21929",
+  "popup_id": "popup-lamine-yamal-21929",
+  "name": "YAMAL",
+  "searchName": "LAMINE YAMAL",
+  "slug": "lamine-yamal-legendary",
+  "card_type": "legendary",
+  "rating": 86,
+  "Position-box": "Rw.png",
+  "card-bg": "Legendary-nonmax-card.png",
+  "border": "Legendary-nonmax-border.png",
+  "rating_circle": "Nonmax-80-89.png",
+  "game-card-bg": "L-r-c.png",
+  "photo": "21929.webp",
+  "flag": "es.png",
+  "star": "Legendary-nonmax-star.png",
+  "max-star": "Legendary-max-star.png",
+  "nationality": "Spain",
+  "nationality_code": "t199.png",
+  "height": "180 cm",
+  "weight": "72kg",
+  "age": "19",
+  "foot": "Left",
+  "coin": "2970",
+  "max-card": "Legendary-max-card.png",
+  "max-border": "Legendary-max-border.png",
+  "max-rating-circle": "Max-90-1000.png",
+  "bio": "Lamine Yamal is a Spanish winger for Barcelona in Dream League Soccer 2026.",
+  "stats": { "SPE": 85, "ACC": 93, "STA": 82, "STR": 65, "CON": 94, "PAS": 91, "SHO": 89, "TAC": 40 }
+}
+]
