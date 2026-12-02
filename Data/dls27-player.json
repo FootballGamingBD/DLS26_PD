@@ -90,8 +90,8 @@
     "stats": { "SPE": 76, "ACC": 69, "STA": 86, "STR": 91, "CON": 88, "PAS": 92, "SHO": 95, "TAC": 50 }
   },
   {
-    "id": "27135",
-    "popup_id": "popup-raphael-belloli-27135",
+    "id": "15226",
+    "popup_id": "popup-raphael-belloli-15226",
     "name": "RAPHINHA",
     "searchName": "RAPHAEL BELLOLI",
     "slug": "raphael-belloli-legendary",
@@ -102,7 +102,7 @@
     "border": "Legendary-nonmax-border.png",
     "rating_circle": "Nonmax-80-89.png",
     "game-card-bg": "L-r-c.png",
-    "photo": "27135.webp",
+    "photo": "15226.webp",
     "flag": "br.png",
     "star": "Legendary-nonmax-star.png",
     "max-star": "Legendary-max-star.png",
