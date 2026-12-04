@@ -58,5 +58,186 @@
         "max": "legendary_max_star.png"
       }
     }
+  ],
+  "SPECIAL_PLAYER_CARDS": [
+    {
+      "card_type": "Classic Player",
+      "game_card_bg": "special.png",
+      "non_max_card": "classic_player.png",
+      "max_card": "classic_player_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "classic_player_star.png",
+        "max": "classic_player_max_star.png"
+      }
+    },
+    {
+      "card_type": "Dream Star 2025",
+      "game_card_bg": "special.png",
+      "non_max_card": "dream_star_2025.png",
+      "max_card": "dream_star_2025_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "dream_star_2025_star.png",
+        "max": "dream_star_2025_max_star.png"
+      }
+    },
+    {
+      "card_type": "Kick Of Stars 2026",
+      "game_card_bg": "special.png",
+      "non_max_card": "kick_of_stars_2026.png",
+      "max_card": "kick_of_stars_2026_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "kick_of_stars_2026_star.png",
+        "max": "kick_of_stars_2026_max_star.png"
+      }
+    },
+    {
+      "card_type": "Champion",
+      "game_card_bg": "special.png",
+      "non_max_card": "champion.png",
+      "max_card": "champion_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "champion_star.png",
+        "max": "champion_max_star.png"
+      }
+    },
+    {
+      "card_type": "Team Of 2025",
+      "game_card_bg": "special.png",
+      "non_max_card": "team_of_2025.png",
+      "max_card": "team_of_2025_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "team_of_2025_star.png",
+        "max": "team_of_2025_max_star.png"
+      }
+    },
+    {
+      "card_type": "Dream Star 2026",
+      "game_card_bg": "special.png",
+      "non_max_card": "dream_star_2026.png",
+      "max_card": "dream_star_2026_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "dream_star_2026_star.png",
+        "max": "dream_star_2026_max_star.png"
+      }
+    },
+    {
+      "card_type": "World Heros",
+      "game_card_bg": "special.png",
+      "non_max_card": "world_heros.png",
+      "max_card": "world_heros_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "world_heros_star.png",
+        "max": "world_heros_max_star.png"
+      }
+    },
+    {
+      "card_type": "World Cup Winner's",
+      "game_card_bg": "special.png",
+      "non_max_card": "world_cup_winners.png",
+      "max_card": "world_cup_winners_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "world_cup_winners_star.png",
+        "max": "world_cup_winners_max_star.png"
+      }
+    },
+    {
+      "card_type": "Cult Heros",
+      "game_card_bg": "special.png",
+      "non_max_card": "cult_heros.png",
+      "max_card": "cult_heros_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "cult_heros_star.png",
+        "max": "cult_heros_max_star.png"
+      }
+    },
+    {
+      "card_type": "Season Pass",
+      "game_card_bg": "special.png",
+      "non_max_card": "season_pass.png",
+      "max_card": "season_pass_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "season_pass_star.png",
+        "max": "season_pass_max_star.png"
+      }
+    },
+    {
+      "card_type": "Team Of 2026",
+      "game_card_bg": "special.png",
+      "non_max_card": "team_of_2026.png",
+      "max_card": "team_of_2026_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "team_of_2026_star.png",
+        "max": "team_of_2026_max_star.png"
+      }
+    },
+    {
+      "card_type": "Kick Of stars 2027",
+      "game_card_bg": "special.png",
+      "non_max_card": "kick_of_stars_2027.png",
+      "max_card": "kick_of_stars_2027_max.png",
+      "rating_circle": {
+        "non_max": "Nonmax-80-89.png",
+        "max": "max-90-1000.png"
+      },
+      "star": {
+        "non_max": "kick_of_stars_2027_star.png",
+        "max": "kick_of_stars_2027_max_star.png"
+      }
+    },
+    {
+      "card_type": "Dynamic Star",
+      "game_card_bg": "special.png",
+      "non_max_card": "dynamic_star.png",
+      "max_card": "dynamic_star_max.png",
+      "rating_circle": "dynamic_rating_circle.png",
+      "star": {
+        "non_max": "dynamic_star_star.png",
+        "max": "dynamic_star_max_star.png"
+      }
+    }
   ]
 }
