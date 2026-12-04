@@ -4,6 +4,7 @@
       "card_type": "Legendary",
       "min_rating": 80,
       "max_rating": 89,
+      "game_card_bg": "L-R-C.png",
       "non_max_card": "legendary.png",
       "max_card": "legendary_max.png",
       "rating_circle": {
@@ -19,6 +20,7 @@
       "card_type": "Rare",
       "min_rating": 70,
       "max_rating": 79,
+      "game_card_bg": "L-R-C.png",
       "non_max_card": "rare.png",
       "max_card": "rare_max_card.png",
       "rating_circle": {
@@ -31,30 +33,26 @@
       }
     },
     {
-      "card_type": "Common_60_69",
-      "min_rating": 60,
-      "max_rating": 69,
-      "non_max_card": "common.png",
-      "max_card": "common_max_card.png",
-      "rating_circle": {
-        "non_max": "Nonmax-60-69.png",
-        "max": "Max-70-79.png"
-      },
-      "star": {
-        "non_max": "legendary_star.png",
-        "max": "legendary_max_star.png"
-      }
-    },
-    {
       "card_type": "Common",
       "min_rating": 1,
-      "max_rating": 59,
+      "max_rating": 69,
+      "game_card_bg": "L-R-C.png",
       "non_max_card": "common.png",
       "max_card": "common_max_card.png",
-      "rating_circle": {
-        "non_max": "Nonmax-1-59.png",
-        "max": "Max-1-59.png"
-      },
+      "rating_circle": [
+        {
+          "min_rating": 60,
+          "max_rating": 69,
+          "non_max": "Nonmax-60-69.png",
+          "max": "Max-70-79.png"
+        },
+        {
+          "min_rating": 1,
+          "max_rating": 59,
+          "non_max": "Nonmax-1-59.png",
+          "max": "Max-1-59.png"
+        }
+      ],
       "star": {
         "non_max": "legendary_star.png",
         "max": "legendary_max_star.png"
