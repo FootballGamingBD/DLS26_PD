@@ -63,6 +63,7 @@
     {
       "card_type": "Classic Player",
       "game_card_bg": "special.png",
+      "year-box": "Classic-year.png",
       "non_max_card": "classic_player.png",
       "max_card": "classic_player_max.png",
       "rating_circle": {
@@ -77,6 +78,7 @@
     {
       "card_type": "Dream Star 2025",
       "game_card_bg": "special.png",
+      "year-box": "Ds25-year.png",
       "non_max_card": "dream_star_2025.png",
       "max_card": "dream_star_2025_max.png",
       "rating_circle": {
@@ -91,6 +93,7 @@
     {
       "card_type": "Kick Of Stars 2026",
       "game_card_bg": "special.png",
+      "year-box": "Kick-year.png",
       "non_max_card": "kick_of_stars_2026.png",
       "max_card": "kick_of_stars_2026_max.png",
       "rating_circle": {
@@ -105,6 +108,7 @@
     {
       "card_type": "Champion",
       "game_card_bg": "special.png",
+      "year-box": "Champion-year.png",
       "non_max_card": "champion.png",
       "max_card": "champion_max.png",
       "rating_circle": {
@@ -119,6 +123,7 @@
     {
       "card_type": "Team Of 2025",
       "game_card_bg": "special.png",
+      "year-box": "Year-c25.png",
       "non_max_card": "team_of_2025.png",
       "max_card": "team_of_2025_max.png",
       "rating_circle": {
@@ -133,6 +138,7 @@
     {
       "card_type": "Dream Star 2026",
       "game_card_bg": "special.png",
+      "year-box": "Ds26-year.png",
       "non_max_card": "dream_star_2026.png",
       "max_card": "dream_star_2026_max.png",
       "rating_circle": {
@@ -147,6 +153,7 @@
     {
       "card_type": "World Heros",
       "game_card_bg": "special.png",
+      "year-box": "World-year.png",
       "non_max_card": "world_heros.png",
       "max_card": "world_heros_max.png",
       "rating_circle": {
@@ -161,6 +168,7 @@
     {
       "card_type": "World Cup Winner's",
       "game_card_bg": "special.png",
+      "year-box": "World-year.png",
       "non_max_card": "world_cup_winners.png",
       "max_card": "world_cup_winners_max.png",
       "rating_circle": {
@@ -175,6 +183,7 @@
     {
       "card_type": "Cult Heros",
       "game_card_bg": "special.png",
+      "year-box": "Cult-year.png",
       "non_max_card": "cult_heros.png",
       "max_card": "cult_heros_max.png",
       "rating_circle": {
@@ -189,6 +198,7 @@
     {
       "card_type": "Season Pass",
       "game_card_bg": "special.png",
+      "year-box": null,
       "non_max_card": "season_pass.png",
       "max_card": "season_pass_max.png",
       "rating_circle": {
@@ -203,6 +213,7 @@
     {
       "card_type": "Team Of 2026",
       "game_card_bg": "special.png",
+      "year-box": "T26-year.png",
       "non_max_card": "team_of_2026.png",
       "max_card": "team_of_2026_max.png",
       "rating_circle": {
@@ -217,6 +228,7 @@
     {
       "card_type": "Kick Of stars 2027",
       "game_card_bg": "special.png",
+      "year-box": "Kick-year.png",
       "non_max_card": "kick_of_stars_2027.png",
       "max_card": "kick_of_stars_2027_max.png",
       "rating_circle": {
@@ -231,6 +243,7 @@
     {
       "card_type": "Dynamic Star",
       "game_card_bg": "special.png",
+      "year-box": "Dynamic-year.png",
       "non_max_card": "dynamic_star.png",
       "max_card": "dynamic_star_max.png",
       "rating_circle": "dynamic_rating_circle.png",
