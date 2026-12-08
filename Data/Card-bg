@@ -4,7 +4,7 @@
       "card_type": "Legendary",
       "min_rating": 80,
       "max_rating": 89,
-      "game_card_bg": "L-R-C.png",
+      "game_card_bg": "L-r-c.png",
       "non_max_card": "legendary.png",
       "max_card": "legendary_max.png",
       "rating_circle": {
@@ -12,45 +12,45 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "legendary_star.png",
-        "max": "legendary_max_star.png"
+        "non_max": "Legendary-nonmax-star.png",
+        "max": "Legendary-max-star.png"
       }
     },
     {
       "card_type": "Rare",
       "min_rating": 70,
       "max_rating": 79,
-      "game_card_bg": "L-R-C.png",
+      "game_card_bg": "L-r-c.png",
       "non_max_card": "rare.png",
       "max_card": "rare_max_card.png",
       "rating_circle": {
         "non_max": "Nonmax-70-79.png",
-        "max": "max-80-89.png"
+        "max": "Max-80-89.png"
       },
       "star": {
-        "non_max": "legendary_star.png",
-        "max": "legendary_max_star.png"
+        "non_max": "Rare-nonmax-star.png",
+        "max": "Rare-max-star.png"
       }
     },
     {
       "card_type": "Common",
       "min_rating": 1,
       "max_rating": 69,
-      "game_card_bg": "L-R-C.png",
+      "game_card_bg": "L-r-c.png",
       "non_max_card": "common.png",
       "max_card": "common_max_card.png",
       "rating_circle": [
         {
           "min_rating": 60,
           "max_rating": 69,
-          "non_max": "Nonmax-60-69.png",
+          "non_max": "NonMax-60-69.png",
           "max": "Max-70-79.png"
         },
         {
           "min_rating": 1,
           "max_rating": 59,
-          "non_max": "Nonmax-1-59.png",
-          "max": "Max-1-59.png"
+          "non_max": "NonMax-1-59.png",
+          "max": "Max-60-69.png"
         }
       ],
       "star": {
@@ -71,8 +71,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "classic_player_star.png",
-        "max": "classic_player_max_star.png"
+        "non_max": "Classic-star.png",
+        "max": "Classic-star.png"
       }
     },
     {
@@ -86,8 +86,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "dream_star_2025_star.png",
-        "max": "dream_star_2025_max_star.png"
+        "non_max": "Ds25-star.png",
+        "max": "Ds25-star.png"
       }
     },
     {
@@ -101,8 +101,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "kick_of_stars_2026_star.png",
-        "max": "kick_of_stars_2026_max_star.png"
+        "non_max": "kick26.png",
+        "max": "kick26.png"
       }
     },
     {
@@ -116,8 +116,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "champion_star.png",
-        "max": "champion_max_star.png"
+        "non_max": "Champion-star.png",
+        "max": "Champion-star.png"
       }
     },
     {
@@ -131,8 +131,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "team_of_2025_star.png",
-        "max": "team_of_2025_max_star.png"
+        "non_max": "T26-star.png",
+        "max": "T26-star.png"
       }
     },
     {
@@ -146,8 +146,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "dream_star_2026_star.png",
-        "max": "dream_star_2026_max_star.png"
+        "non_max": "Ds26-star.png",
+        "max": "Ds26-star.png"
       }
     },
     {
@@ -161,8 +161,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "world_heros_star.png",
-        "max": "world_heros_max_star.png"
+        "non_max": "Ds25-star.png",
+        "max": "Ds25-star.png"
       }
     },
     {
@@ -176,8 +176,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "world_cup_winners_star.png",
-        "max": "world_cup_winners_max_star.png"
+        "non_max": "Champion26-star.png",
+        "max": "Champion26-star.png"
       }
     },
     {
@@ -191,8 +191,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "cult_heros_star.png",
-        "max": "cult_heros_max_star.png"
+        "non_max": "Cult-star.png",
+        "max": "Cult-star.png"
       }
     },
     {
@@ -206,8 +206,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "season_pass_star.png",
-        "max": "season_pass_max_star.png"
+        "non_max": "seasonpass-star.png",
+        "max": "seasonpass-star.png"
       }
     },
     {
@@ -221,8 +221,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "team_of_2026_star.png",
-        "max": "team_of_2026_max_star.png"
+        "non_max": "T26-star.png",
+        "max": "T26-star.png"
       }
     },
     {
@@ -236,8 +236,8 @@
         "max": "max-90-1000.png"
       },
       "star": {
-        "non_max": "kick_of_stars_2027_star.png",
-        "max": "kick_of_stars_2027_max_star.png"
+        "non_max": "k27-star.png",
+        "max": "k27-star.png"
       }
     },
     {
@@ -248,8 +248,8 @@
       "max_card": "dynamic_star_max.png",
       "rating_circle": "dynamic_rating_circle.png",
       "star": {
-        "non_max": "dynamic_star_star.png",
-        "max": "dynamic_star_max_star.png"
+        "non_max": "Dynamic-star.png",
+        "max": "Dynamic-star.png"
       }
     }
   ]
