@@ -273,7 +273,7 @@
     },
     "year": 2004,
     "foot": null,
-    "rating": null,
+    "rating": 83,
     "value": null,
     "player_photo": "25092.webp"
   },
@@ -397,7 +397,7 @@
     },
     "year": 1998,
     "foot": null,
-    "rating": null,
+    "rating": 83,
     "value": null,
     "player_photo": "25096.webp"
   },
@@ -800,7 +800,7 @@
     },
     "year": 2011,
     "foot": null,
-    "rating": null,
+    "rating": 83,
     "value": null,
     "player_photo": "25846.webp"
   },
@@ -893,7 +893,7 @@
     },
     "year": 2013,
     "foot": null,
-    "rating": null,
+    "rating": 84,
     "value": null,
     "player_photo": "25977.webp"
   },
@@ -1017,8 +1017,8 @@
     },
     "year": 2025,
     "foot": null,
-    "rating": null,
-    "value": null,
+    "rating": 83,
+    "value": 1235,
     "player_photo": "25985.webp"
   },
   {
@@ -1141,7 +1141,7 @@
     },
     "year": 2025,
     "foot": null,
-    "rating": null,
+    "rating": 84,
     "value": null,
     "player_photo": "25989.webp"
   },
@@ -1389,7 +1389,7 @@
     },
     "year": 2002,
     "foot": null,
-    "rating": null,
+    "rating": 84,
     "value": null,
     "player_photo": "26839.webp"
   },
@@ -2350,7 +2350,7 @@
     },
     "year": 2026,
     "foot": null,
-    "rating": null,
+    "rating": 86,
     "value": null,
     "player_photo": "27511.webp"
   },
@@ -3280,7 +3280,7 @@
     },
     "year": 2026,
     "foot": null,
-    "rating": null,
+    "rating": 84,
     "value": null,
     "player_photo": "27827.webp"
   },
@@ -3435,7 +3435,7 @@
     },
     "year": 2026,
     "foot": null,
-    "rating": null,
+    "rating": 84,
     "value": null,
     "player_photo": "27832.webp"
   },
@@ -3869,8 +3869,8 @@
     },
     "year": 2018,
     "foot": null,
-    "rating": null,
-    "value": null,
+    "rating": 84,
+    "value": 1340,
     "player_photo": "27847.webp"
   },
   {
@@ -4024,8 +4024,8 @@
     },
     "year": 2026,
     "foot": null,
-    "rating": null,
-    "value": null,
+    "rating": 83,
+    "value": 640,
     "player_photo": "28237.webp"
   },
   {
@@ -4644,7 +4644,7 @@
     },
     "year": 2026,
     "foot": null,
-    "rating": null,
+    "rating": 83,
     "value": null,
     "player_photo": "28658.webp"
   },
@@ -4706,7 +4706,7 @@
     },
     "year": 2004,
     "foot": null,
-    "rating": null,
+    "rating": 86,
     "value": null,
     "player_photo": "29081.webp"
   },
