@@ -555,7 +555,7 @@
     "id": "454",
     "name": "Cuéllar",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "456",
@@ -1203,7 +1203,7 @@
     "id": "1295",
     "name": "Carey",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t603"
   },
   {
     "id": "1299",
@@ -1659,7 +1659,7 @@
     "id": "2313",
     "name": "Yarmolenko",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t356"
   },
   {
     "id": "2333",
@@ -2277,7 +2277,7 @@
     "id": "2842",
     "name": "Martins Indi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t351"
   },
   {
     "id": "2862",
@@ -2559,7 +2559,7 @@
     "id": "3179",
     "name": "Navas",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t242"
   },
   {
     "id": "3181",
@@ -2577,7 +2577,7 @@
     "id": "3186",
     "name": "Borges",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t242"
   },
   {
     "id": "3189",
@@ -3075,7 +3075,7 @@
     "id": "3737",
     "name": "Cook",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t486"
   },
   {
     "id": "3740",
@@ -3357,7 +3357,7 @@
     "id": "3935",
     "name": "Saivet",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t233"
   },
   {
     "id": "3949",
@@ -3387,7 +3387,7 @@
     "id": "3984",
     "name": "Corchia",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "3988",
@@ -4737,7 +4737,7 @@
     "id": "5284",
     "name": "Graham",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t429"
   },
   {
     "id": "5294",
@@ -4899,7 +4899,7 @@
     "id": "5347",
     "name": "Robles",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t527"
   },
   {
     "id": "5355",
@@ -5037,7 +5037,7 @@
     "id": "5416",
     "name": "Souttar",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t149"
   },
   {
     "id": "5418",
@@ -5127,7 +5127,7 @@
     "id": "5478",
     "name": "Antonio",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "5484",
@@ -6009,7 +6009,7 @@
     "id": "6623",
     "name": "Fernández",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "6640",
@@ -6141,7 +6141,7 @@
     "id": "6731",
     "name": "May",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t603"
   },
   {
     "id": "6735",
@@ -6489,7 +6489,7 @@
     "id": "6953",
     "name": "Büttner",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "6956",
@@ -7005,7 +7005,7 @@
     "id": "7362",
     "name": "Cresswell",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t14"
   },
   {
     "id": "7364",
@@ -7077,7 +7077,7 @@
     "id": "7390",
     "name": "Hanley",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t146"
   },
   {
     "id": "7392",
@@ -7263,7 +7263,7 @@
     "id": "7447",
     "name": "Leckie",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t230"
   },
   {
     "id": "7449",
@@ -7575,7 +7575,7 @@
     "id": "7595",
     "name": "Odoi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t215"
   },
   {
     "id": "7600",
@@ -7629,7 +7629,7 @@
     "id": "7668",
     "name": "Armstrong",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t140"
   },
   {
     "id": "7669",
@@ -7695,7 +7695,7 @@
     "id": "7704",
     "name": "Lecomte",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t8"
   },
   {
     "id": "7710",
@@ -7815,7 +7815,7 @@
     "id": "7823",
     "name": "Bannan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t40"
   },
   {
     "id": "7824",
@@ -8091,7 +8091,7 @@
     "id": "8003",
     "name": "Leno",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t8"
   },
   {
     "id": "8005",
@@ -8157,7 +8157,7 @@
     "id": "8037",
     "name": "Appiah",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "8042",
@@ -8217,7 +8217,7 @@
     "id": "8066",
     "name": "Godden",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t426"
   },
   {
     "id": "8101",
@@ -8919,7 +8919,7 @@
     "id": "9515",
     "name": "Byram",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t30"
   },
   {
     "id": "9518",
@@ -9675,7 +9675,7 @@
     "id": "10120",
     "name": "Dunk",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "10145",
@@ -9711,7 +9711,7 @@
     "id": "10159",
     "name": "Kane",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "10162",
@@ -9747,7 +9747,7 @@
     "id": "10169",
     "name": "Luongo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t261"
   },
   {
     "id": "10173",
@@ -9777,7 +9777,7 @@
     "id": "10188",
     "name": "Newell",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t146"
   },
   {
     "id": "10193",
@@ -9819,7 +9819,7 @@
     "id": "10202",
     "name": "Wallace",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t431"
   },
   {
     "id": "10204",
@@ -9897,7 +9897,7 @@
     "id": "10225",
     "name": "Veltman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t17"
   },
   {
     "id": "10228",
@@ -9933,7 +9933,7 @@
     "id": "10240",
     "name": "te Wierik",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t314"
   },
   {
     "id": "10244",
@@ -10059,7 +10059,7 @@
     "id": "10286",
     "name": "Kostić",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t197"
   },
   {
     "id": "10287",
@@ -10119,7 +10119,7 @@
     "id": "10307",
     "name": "Foor",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "10309",
@@ -10203,7 +10203,7 @@
     "id": "10337",
     "name": "McGowan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t603"
   },
   {
     "id": "10338",
@@ -10221,7 +10221,7 @@
     "id": "10341",
     "name": "Holt",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t150"
   },
   {
     "id": "10343",
@@ -10587,7 +10587,7 @@
     "id": "10725",
     "name": "Sørensen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t253"
   },
   {
     "id": "10728",
@@ -10935,7 +10935,7 @@
     "id": "11038",
     "name": "Chalobah",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t426"
   },
   {
     "id": "11040",
@@ -10989,7 +10989,7 @@
     "id": "11066",
     "name": "Otto",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t539"
   },
   {
     "id": "11067",
@@ -11733,7 +11733,7 @@
     "id": "11517",
     "name": "Widmer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t256"
   },
   {
     "id": "11519",
@@ -11931,7 +11931,7 @@
     "id": "11595",
     "name": "Fiorillo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "11601",
@@ -12141,7 +12141,7 @@
     "id": "11652",
     "name": "Lala",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "11654",
@@ -12267,7 +12267,7 @@
     "id": "11699",
     "name": "Palmer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t40"
   },
   {
     "id": "11700",
@@ -12315,7 +12315,7 @@
     "id": "11717",
     "name": "Nardi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "11720",
@@ -12423,7 +12423,7 @@
     "id": "11762",
     "name": "Brandt",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t196"
   },
   {
     "id": "11764",
@@ -12633,7 +12633,7 @@
     "id": "11851",
     "name": "Mbemba",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t388"
   },
   {
     "id": "11852",
@@ -12765,7 +12765,7 @@
     "id": "11908",
     "name": "Rulli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t11"
   },
   {
     "id": "11917",
@@ -12813,7 +12813,7 @@
     "id": "11986",
     "name": "Minamino",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t54"
   },
   {
     "id": "12016",
@@ -12861,7 +12861,7 @@
     "id": "12046",
     "name": "Duncan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t612"
   },
   {
     "id": "12047",
@@ -13017,7 +13017,7 @@
     "id": "12194",
     "name": "Schär",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t31"
   },
   {
     "id": "12196",
@@ -13131,7 +13131,7 @@
     "id": "12225",
     "name": "Pašalić",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t329"
   },
   {
     "id": "12226",
@@ -13305,7 +13305,7 @@
     "id": "12345",
     "name": "Bonham",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t4"
   },
   {
     "id": "12349",
@@ -13323,7 +13323,7 @@
     "id": "12353",
     "name": "Doherty",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t39"
   },
   {
     "id": "12354",
@@ -13365,7 +13365,7 @@
     "id": "12374",
     "name": "Zapata",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t432"
   },
   {
     "id": "12375",
@@ -13425,7 +13425,7 @@
     "id": "12389",
     "name": "Suárez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t539"
   },
   {
     "id": "12394",
@@ -13437,7 +13437,7 @@
     "id": "12395",
     "name": "Horta",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t343"
   },
   {
     "id": "12397",
@@ -13521,13 +13521,13 @@
     "id": "12420",
     "name": "Abergel",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t57"
   },
   {
     "id": "12421",
     "name": "Samba",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t59"
   },
   {
     "id": "12422",
@@ -13569,7 +13569,7 @@
     "id": "12429",
     "name": "Grealish",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t7"
   },
   {
     "id": "12433",
@@ -13599,13 +13599,13 @@
     "id": "12445",
     "name": "Darida",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t206"
   },
   {
     "id": "12446",
     "name": "Jullien",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "12452",
@@ -13635,7 +13635,7 @@
     "id": "12457",
     "name": "Riedewald",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t39"
   },
   {
     "id": "12458",
@@ -13905,13 +13905,13 @@
     "id": "12605",
     "name": "Gómez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t688"
   },
   {
     "id": "12608",
     "name": "Sanson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t57"
   },
   {
     "id": "12609",
@@ -13935,7 +13935,7 @@
     "id": "12614",
     "name": "Mascarell",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "12619",
@@ -13995,7 +13995,7 @@
     "id": "12643",
     "name": "Foulquier",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t119"
   },
   {
     "id": "12644",
@@ -14055,7 +14055,7 @@
     "id": "12659",
     "name": "Gray",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t2"
   },
   {
     "id": "12662",
@@ -14157,13 +14157,13 @@
     "id": "12690",
     "name": "Bettinelli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t11"
   },
   {
     "id": "12693",
     "name": "John",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t151"
   },
   {
     "id": "12695",
@@ -14211,7 +14211,7 @@
     "id": "12704",
     "name": "Wells",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t597"
   },
   {
     "id": "12706",
@@ -14265,7 +14265,7 @@
     "id": "12722",
     "name": "Toljan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t272"
   },
   {
     "id": "12728",
@@ -14295,7 +14295,7 @@
     "id": "12735",
     "name": "Nakamba",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t548"
   },
   {
     "id": "12738",
@@ -14661,7 +14661,7 @@
     "id": "12843",
     "name": "Bianchetti",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t440"
   },
   {
     "id": "12844",
@@ -14757,7 +14757,7 @@
     "id": "12904",
     "name": "Wilson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t493"
   },
   {
     "id": "12905",
@@ -14799,7 +14799,7 @@
     "id": "12944",
     "name": "Peersman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t341"
   },
   {
     "id": "12946",
@@ -14931,7 +14931,7 @@
     "id": "12984",
     "name": "Areola",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t17"
   },
   {
     "id": "12989",
@@ -15255,7 +15255,7 @@
     "id": "13147",
     "name": "Thomas",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t352"
   },
   {
     "id": "13150",
@@ -15429,7 +15429,7 @@
     "id": "13195",
     "name": "Hendrie",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t144"
   },
   {
     "id": "13196",
@@ -15651,7 +15651,7 @@
     "id": "13354",
     "name": "Gómez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "13355",
@@ -15669,7 +15669,7 @@
     "id": "13357",
     "name": "Cataldi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t74"
   },
   {
     "id": "13360",
@@ -15909,7 +15909,7 @@
     "id": "13722",
     "name": "Lumley",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t40"
   },
   {
     "id": "13724",
@@ -15945,7 +15945,7 @@
     "id": "13729",
     "name": "Ramírez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "13730",
@@ -16131,7 +16131,7 @@
     "id": "13777",
     "name": "Nyambe",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t26"
   },
   {
     "id": "13778",
@@ -16203,7 +16203,7 @@
     "id": "13803",
     "name": "Lerma",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t25"
   },
   {
     "id": "13804",
@@ -16221,7 +16221,7 @@
     "id": "13806",
     "name": "Moreno",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t120"
   },
   {
     "id": "13807",
@@ -16233,7 +16233,7 @@
     "id": "13808",
     "name": "Raíllo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "13809",
@@ -16365,7 +16365,7 @@
     "id": "13850",
     "name": "La Gumina",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t628"
   },
   {
     "id": "13851",
@@ -16419,13 +16419,13 @@
     "id": "13863",
     "name": "Haps",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t612"
   },
   {
     "id": "13864",
     "name": "Nunes do Nascime",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "13865",
@@ -16443,7 +16443,7 @@
     "id": "13867",
     "name": "Tierney",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t141"
   },
   {
     "id": "13868",
@@ -16515,7 +16515,7 @@
     "id": "13886",
     "name": "Maitland-Niles",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t7"
   },
   {
     "id": "13888",
@@ -16527,7 +16527,7 @@
     "id": "13890",
     "name": "Darikwa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t694"
   },
   {
     "id": "13896",
@@ -16911,7 +16911,7 @@
     "id": "14011",
     "name": "Drommel",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t308"
   },
   {
     "id": "14013",
@@ -16995,7 +16995,7 @@
     "id": "14049",
     "name": "Bentancur",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t16"
   },
   {
     "id": "14053",
@@ -17367,7 +17367,7 @@
     "id": "14145",
     "name": "Grant",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t426"
   },
   {
     "id": "14148",
@@ -17385,7 +17385,7 @@
     "id": "14155",
     "name": "Nagy",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t383"
   },
   {
     "id": "14156",
@@ -17583,7 +17583,7 @@
     "id": "14202",
     "name": "Bednarek",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t351"
   },
   {
     "id": "14203",
@@ -17715,7 +17715,7 @@
     "id": "14236",
     "name": "Clark",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t145"
   },
   {
     "id": "14238",
@@ -17781,7 +17781,7 @@
     "id": "14255",
     "name": "Traoré",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t121"
   },
   {
     "id": "14258",
@@ -17817,7 +17817,7 @@
     "id": "14265",
     "name": "Lindsay",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t35"
   },
   {
     "id": "14270",
@@ -18069,7 +18069,7 @@
     "id": "14342",
     "name": "van de Beek",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t553"
   },
   {
     "id": "14344",
@@ -19131,7 +19131,7 @@
     "id": "14678",
     "name": "Galilea",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t110"
   },
   {
     "id": "14683",
@@ -19317,7 +19317,7 @@
     "id": "14739",
     "name": "Deiola",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t67"
   },
   {
     "id": "14740",
@@ -19503,7 +19503,7 @@
     "id": "14805",
     "name": "Windass",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "14806",
@@ -20061,7 +20061,7 @@
     "id": "14916",
     "name": "Sels",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t32"
   },
   {
     "id": "14917",
@@ -20139,7 +20139,7 @@
     "id": "14930",
     "name": "Vesga",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "14934",
@@ -20205,7 +20205,7 @@
     "id": "14950",
     "name": "Robinson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t23"
   },
   {
     "id": "14951",
@@ -20223,7 +20223,7 @@
     "id": "14953",
     "name": "Torreira",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t217"
   },
   {
     "id": "14954",
@@ -20301,13 +20301,13 @@
     "id": "14967",
     "name": "Egan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t9"
   },
   {
     "id": "14968",
     "name": "Bentley",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t24"
   },
   {
     "id": "14969",
@@ -20541,7 +20541,7 @@
     "id": "15096",
     "name": "Gorenc Stanković",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t251"
   },
   {
     "id": "15097",
@@ -20643,7 +20643,7 @@
     "id": "15114",
     "name": "Carraça",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t530"
   },
   {
     "id": "15116",
@@ -20667,7 +20667,7 @@
     "id": "15119",
     "name": "Olij",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t197"
   },
   {
     "id": "15120",
@@ -20889,7 +20889,7 @@
     "id": "15165",
     "name": "van der Steen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t350"
   },
   {
     "id": "15166",
@@ -21081,7 +21081,7 @@
     "id": "15208",
     "name": "Dias",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t598"
   },
   {
     "id": "15209",
@@ -21141,13 +21141,13 @@
     "id": "15219",
     "name": "Schuurman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t350"
   },
   {
     "id": "15220",
     "name": "Angelo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t527"
   },
   {
     "id": "15221",
@@ -21177,7 +21177,7 @@
     "id": "15225",
     "name": "Konan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t19"
   },
   {
     "id": "15226",
@@ -21231,7 +21231,7 @@
     "id": "15238",
     "name": "Woodman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t10"
   },
   {
     "id": "15239",
@@ -21351,7 +21351,7 @@
     "id": "15265",
     "name": "Lo Celso",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t333"
   },
   {
     "id": "15266",
@@ -21375,7 +21375,7 @@
     "id": "15269",
     "name": "Johnstone",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t141"
   },
   {
     "id": "15270",
@@ -21387,13 +21387,13 @@
     "id": "15271",
     "name": "Coyle",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t9"
   },
   {
     "id": "15272",
     "name": "Mendes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t530"
   },
   {
     "id": "15273",
@@ -21651,7 +21651,7 @@
     "id": "15383",
     "name": "Odriozola",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t270"
   },
   {
     "id": "15384",
@@ -21915,7 +21915,7 @@
     "id": "15537",
     "name": "Pezzella",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t440"
   },
   {
     "id": "15538",
@@ -21951,7 +21951,7 @@
     "id": "15543",
     "name": "Alejo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t114"
   },
   {
     "id": "15544",
@@ -22143,7 +22143,7 @@
     "id": "15577",
     "name": "de Andrade",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t16"
   },
   {
     "id": "15579",
@@ -22365,7 +22365,7 @@
     "id": "15619",
     "name": "Worrall",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "15620",
@@ -22617,7 +22617,7 @@
     "id": "15665",
     "name": "Martín",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t112"
   },
   {
     "id": "15666",
@@ -22689,7 +22689,7 @@
     "id": "15680",
     "name": "Brooks",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t486"
   },
   {
     "id": "15681",
@@ -22725,7 +22725,7 @@
     "id": "15686",
     "name": "Coda",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "15687",
@@ -22815,7 +22815,7 @@
     "id": "15706",
     "name": "Arrizabalaga",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t0"
   },
   {
     "id": "15707",
@@ -22893,7 +22893,7 @@
     "id": "15724",
     "name": "Potts",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t35"
   },
   {
     "id": "15725",
@@ -23031,7 +23031,7 @@
     "id": "15747",
     "name": "Sivera",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t539"
   },
   {
     "id": "15748",
@@ -23391,7 +23391,7 @@
     "id": "15816",
     "name": "Randall",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t429"
   },
   {
     "id": "15817",
@@ -23433,13 +23433,13 @@
     "id": "15823",
     "name": "Monteiro",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t315"
   },
   {
     "id": "15824",
     "name": "Hardeveld",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "15825",
@@ -23799,13 +23799,13 @@
     "id": "15889",
     "name": "Caracciolo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t634"
   },
   {
     "id": "15890",
     "name": "Fares",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t74"
   },
   {
     "id": "15891",
@@ -23817,7 +23817,7 @@
     "id": "15892",
     "name": "Andrade David",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "15893",
@@ -24009,7 +24009,7 @@
     "id": "15924",
     "name": "Noppert",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t316"
   },
   {
     "id": "15925",
@@ -24087,7 +24087,7 @@
     "id": "15955",
     "name": "Engels",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t314"
   },
   {
     "id": "15956",
@@ -24219,7 +24219,7 @@
     "id": "15977",
     "name": "Murray",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t18"
   },
   {
     "id": "15978",
@@ -24357,7 +24357,7 @@
     "id": "16001",
     "name": "Rocha",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t610"
   },
   {
     "id": "16002",
@@ -24561,13 +24561,13 @@
     "id": "16035",
     "name": "Mišić",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t203"
   },
   {
     "id": "16036",
     "name": "Tanser",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t143"
   },
   {
     "id": "16037",
@@ -24663,7 +24663,7 @@
     "id": "16259",
     "name": "Dúbravka",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t16"
   },
   {
     "id": "16260",
@@ -24741,7 +24741,7 @@
     "id": "16273",
     "name": "Leonard",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t261"
   },
   {
     "id": "16274",
@@ -25005,7 +25005,7 @@
     "id": "16324",
     "name": "Bernede",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t93"
   },
   {
     "id": "16325",
@@ -25203,7 +25203,7 @@
     "id": "16357",
     "name": "Nyland",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t359"
   },
   {
     "id": "16358",
@@ -25263,7 +25263,7 @@
     "id": "16369",
     "name": "Vlachodimos",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t116"
   },
   {
     "id": "16370",
@@ -25341,7 +25341,7 @@
     "id": "16382",
     "name": "Bissouma",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t196"
   },
   {
     "id": "16383",
@@ -25443,7 +25443,7 @@
     "id": "16399",
     "name": "Jakupovic",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t534"
   },
   {
     "id": "16400",
@@ -25455,7 +25455,7 @@
     "id": "16401",
     "name": "Beghetto",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "16402",
@@ -25485,7 +25485,7 @@
     "id": "16406",
     "name": "Naismith",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t597"
   },
   {
     "id": "16407",
@@ -25707,7 +25707,7 @@
     "id": "16463",
     "name": "Dimitrievski",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t119"
   },
   {
     "id": "16464",
@@ -26037,7 +26037,7 @@
     "id": "16569",
     "name": "Bašić",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t612"
   },
   {
     "id": "16570",
@@ -26079,7 +26079,7 @@
     "id": "16576",
     "name": "Henderson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t25"
   },
   {
     "id": "16577",
@@ -26193,7 +26193,7 @@
     "id": "16597",
     "name": "Kolo Muani",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t73"
   },
   {
     "id": "16598",
@@ -26241,7 +26241,7 @@
     "id": "16605",
     "name": "Burke",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t426"
   },
   {
     "id": "16606",
@@ -26277,7 +26277,7 @@
     "id": "16611",
     "name": "Ganago",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t483"
   },
   {
     "id": "16612",
@@ -26469,7 +26469,7 @@
     "id": "16644",
     "name": "Zaniolo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t83"
   },
   {
     "id": "16645",
@@ -26523,7 +26523,7 @@
     "id": "16654",
     "name": "Coufal",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t206"
   },
   {
     "id": "16655",
@@ -26559,7 +26559,7 @@
     "id": "16660",
     "name": "Opoku",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t215"
   },
   {
     "id": "16661",
@@ -26847,7 +26847,7 @@
     "id": "17044",
     "name": "Stojanović",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t251"
   },
   {
     "id": "17045",
@@ -27033,7 +27033,7 @@
     "id": "17075",
     "name": "Brewster",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t26"
   },
   {
     "id": "17076",
@@ -27093,7 +27093,7 @@
     "id": "17085",
     "name": "Ramsdale",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t326"
   },
   {
     "id": "17086",
@@ -27129,7 +27129,7 @@
     "id": "17091",
     "name": "Reine-Adélaïde",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t314"
   },
   {
     "id": "17092",
@@ -27153,7 +27153,7 @@
     "id": "17095",
     "name": "Jordán",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "17096",
@@ -27285,13 +27285,13 @@
     "id": "17117",
     "name": "Thomas",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t151"
   },
   {
     "id": "17118",
     "name": "Chaplin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t29"
   },
   {
     "id": "17119",
@@ -27423,13 +27423,13 @@
     "id": "17140",
     "name": "Phillips",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t9"
   },
   {
     "id": "17141",
     "name": "Field",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t259"
   },
   {
     "id": "17142",
@@ -27525,7 +27525,7 @@
     "id": "17157",
     "name": "De Tomás",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t334"
   },
   {
     "id": "17158",
@@ -27549,7 +27549,7 @@
     "id": "17161",
     "name": "Ferreira",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t527"
   },
   {
     "id": "17162",
@@ -27693,13 +27693,13 @@
     "id": "17185",
     "name": "Lowe",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t40"
   },
   {
     "id": "17186",
     "name": "Clarke",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t26"
   },
   {
     "id": "17187",
@@ -27711,7 +27711,7 @@
     "id": "17188",
     "name": "Grabara",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t73"
   },
   {
     "id": "17189",
@@ -27729,7 +27729,7 @@
     "id": "17191",
     "name": "Álvarez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t17"
   },
   {
     "id": "17192",
@@ -27741,7 +27741,7 @@
     "id": "17193",
     "name": "Martínez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t12"
   },
   {
     "id": "17194",
@@ -27771,7 +27771,7 @@
     "id": "17198",
     "name": "Vidal",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t611"
   },
   {
     "id": "17199",
@@ -27813,7 +27813,7 @@
     "id": "17205",
     "name": "Sadílek",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t206"
   },
   {
     "id": "17206",
@@ -27897,7 +27897,7 @@
     "id": "17219",
     "name": "Centonze",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t483"
   },
   {
     "id": "17220",
@@ -27939,7 +27939,7 @@
     "id": "17226",
     "name": "Perraud",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t50"
   },
   {
     "id": "17227",
@@ -27974,8 +27974,8 @@
   {
     "id": "17232",
     "name": "Duverne",
-    "club": null,
-    "club_code": null
+    "club": "Haiti",
+    "club_code": "t412"
   },
   {
     "id": "17233",
@@ -27987,13 +27987,13 @@
     "id": "17234",
     "name": "Cantwell",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t3"
   },
   {
     "id": "17235",
     "name": "Godfrey",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t149"
   },
   {
     "id": "17236",
@@ -28095,7 +28095,7 @@
     "id": "17252",
     "name": "Sabelli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t71"
   },
   {
     "id": "17253",
@@ -28251,25 +28251,25 @@
     "id": "17278",
     "name": "Wing",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t37"
   },
   {
     "id": "17279",
     "name": "Coulson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t21"
   },
   {
     "id": "17280",
     "name": "Tavernier",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t486"
   },
   {
     "id": "17281",
     "name": "Bola",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "17282",
@@ -28479,7 +28479,7 @@
     "id": "17316",
     "name": "Piroe",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t17"
   },
   {
     "id": "17317",
@@ -28653,7 +28653,7 @@
     "id": "17345",
     "name": "Centelles",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "17346",
@@ -28833,7 +28833,7 @@
     "id": "17375",
     "name": "Pinto",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t607"
   },
   {
     "id": "17376",
@@ -28875,7 +28875,7 @@
     "id": "17382",
     "name": "Fulton",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t41"
   },
   {
     "id": "17383",
@@ -29103,7 +29103,7 @@
     "id": "17420",
     "name": "McMillan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t143"
   },
   {
     "id": "17421",
@@ -29133,7 +29133,7 @@
     "id": "17425",
     "name": "Dykes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t261"
   },
   {
     "id": "17426",
@@ -29169,7 +29169,7 @@
     "id": "17431",
     "name": "Lloris",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "17432",
@@ -29325,7 +29325,7 @@
     "id": "17457",
     "name": "Olliero",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "17458",
@@ -29433,7 +29433,7 @@
     "id": "17475",
     "name": "Larrazabal",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t4"
   },
   {
     "id": "17476",
@@ -29487,7 +29487,7 @@
     "id": "17484",
     "name": "Ferrari",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t81"
   },
   {
     "id": "17485",
@@ -29523,7 +29523,7 @@
     "id": "17490",
     "name": "Mepham",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t43"
   },
   {
     "id": "17491",
@@ -29535,7 +29535,7 @@
     "id": "17492",
     "name": "O'Brien",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "17493",
@@ -29595,7 +29595,7 @@
     "id": "17502",
     "name": "Munetsi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t19"
   },
   {
     "id": "17503",
@@ -29625,7 +29625,7 @@
     "id": "17507",
     "name": "Lemaitre",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t59"
   },
   {
     "id": "17508",
@@ -29763,7 +29763,7 @@
     "id": "17530",
     "name": "Sema",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t388"
   },
   {
     "id": "17531",
@@ -29847,7 +29847,7 @@
     "id": "17544",
     "name": "Kehrer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t196"
   },
   {
     "id": "17545",
@@ -29877,7 +29877,7 @@
     "id": "17549",
     "name": "Porro",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t16"
   },
   {
     "id": "17550",
@@ -29985,7 +29985,7 @@
     "id": "17567",
     "name": "Fofana",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t116"
   },
   {
     "id": "17568",
@@ -30003,13 +30003,13 @@
     "id": "17570",
     "name": "Longstaff",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t260"
   },
   {
     "id": "17571",
     "name": "Rodríguez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t119"
   },
   {
     "id": "17572",
@@ -30039,7 +30039,7 @@
     "id": "17576",
     "name": "Tanganga",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t39"
   },
   {
     "id": "17577",
@@ -30147,7 +30147,7 @@
     "id": "17594",
     "name": "Bakker",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t315"
   },
   {
     "id": "17595",
@@ -30159,7 +30159,7 @@
     "id": "17596",
     "name": "Hyam",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "17597",
@@ -30171,7 +30171,7 @@
     "id": "17598",
     "name": "Østigård",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t71"
   },
   {
     "id": "17599",
@@ -30189,7 +30189,7 @@
     "id": "17601",
     "name": "Sheaf",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "17602",
@@ -30309,7 +30309,7 @@
     "id": "17621",
     "name": "Diomandé",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t218"
   },
   {
     "id": "17622",
@@ -30381,7 +30381,7 @@
     "id": "17633",
     "name": "Sotoca",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t49"
   },
   {
     "id": "17634",
@@ -30465,7 +30465,7 @@
     "id": "17647",
     "name": "Ngakia",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "17648",
@@ -30477,7 +30477,7 @@
     "id": "17649",
     "name": "Danjuma",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t119"
   },
   {
     "id": "17650",
@@ -30513,7 +30513,7 @@
     "id": "17655",
     "name": "Mvogo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t51"
   },
   {
     "id": "17656",
@@ -30573,7 +30573,7 @@
     "id": "17665",
     "name": "Galán",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t430"
   },
   {
     "id": "17666",
@@ -30735,13 +30735,13 @@
     "id": "17692",
     "name": "Balerdi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t80"
   },
   {
     "id": "17693",
     "name": "Gueye",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t120"
   },
   {
     "id": "17694",
@@ -30879,7 +30879,7 @@
     "id": "17716",
     "name": "Shankland",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t149"
   },
   {
     "id": "17717",
@@ -30927,7 +30927,7 @@
     "id": "17724",
     "name": "Kudus",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t16"
   },
   {
     "id": "17725",
@@ -30957,7 +30957,7 @@
     "id": "17729",
     "name": "Ruibal",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t333"
   },
   {
     "id": "17730",
@@ -30969,7 +30969,7 @@
     "id": "17731",
     "name": "Meslier",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t0"
   },
   {
     "id": "17732",
@@ -30993,7 +30993,7 @@
     "id": "17735",
     "name": "Sanusi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t190"
   },
   {
     "id": "17736",
@@ -31029,7 +31029,7 @@
     "id": "17741",
     "name": "López",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t334"
   },
   {
     "id": "17742",
@@ -31407,7 +31407,7 @@
     "id": "17804",
     "name": "Gomes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t53"
   },
   {
     "id": "17805",
@@ -31875,7 +31875,7 @@
     "id": "17882",
     "name": "Wijndal",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t196"
   },
   {
     "id": "17883",
@@ -31989,7 +31989,7 @@
     "id": "17901",
     "name": "Phillips",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t43"
   },
   {
     "id": "17902",
@@ -32007,7 +32007,7 @@
     "id": "17904",
     "name": "Itakura",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t227"
   },
   {
     "id": "17905",
@@ -32019,13 +32019,13 @@
     "id": "17906",
     "name": "Gudmundsson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t260"
   },
   {
     "id": "17907",
     "name": "Strand Larsen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t25"
   },
   {
     "id": "17908",
@@ -32163,7 +32163,7 @@
     "id": "17930",
     "name": "García",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t333"
   },
   {
     "id": "17931",
@@ -32187,7 +32187,7 @@
     "id": "17934",
     "name": "Nteka",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t334"
   },
   {
     "id": "17935",
@@ -32217,7 +32217,7 @@
     "id": "17939",
     "name": "Ciss",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t334"
   },
   {
     "id": "17940",
@@ -32235,7 +32235,7 @@
     "id": "17942",
     "name": "Embarba",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "17943",
@@ -32331,7 +32331,7 @@
     "id": "17958",
     "name": "Szmodics",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t26"
   },
   {
     "id": "17959",
@@ -32433,7 +32433,7 @@
     "id": "17975",
     "name": "Yates",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t21"
   },
   {
     "id": "17976",
@@ -32553,7 +32553,7 @@
     "id": "17995",
     "name": "Ismajli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t432"
   },
   {
     "id": "17996",
@@ -32829,7 +32829,7 @@
     "id": "18041",
     "name": "Bakker",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "18042",
@@ -32871,7 +32871,7 @@
     "id": "18048",
     "name": "Proper",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t316"
   },
   {
     "id": "18049",
@@ -32949,7 +32949,7 @@
     "id": "18061",
     "name": "McCowan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t141"
   },
   {
     "id": "18062",
@@ -32979,7 +32979,7 @@
     "id": "18066",
     "name": "Cochrane",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t2"
   },
   {
     "id": "18067",
@@ -33093,7 +33093,7 @@
     "id": "18085",
     "name": "Fernandes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "18086",
@@ -33267,7 +33267,7 @@
     "id": "18115",
     "name": "Elliott",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t119"
   },
   {
     "id": "18116",
@@ -33297,13 +33297,13 @@
     "id": "18120",
     "name": "Baeza",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "18121",
     "name": "Barrenetxea",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t270"
   },
   {
     "id": "18122",
@@ -33327,7 +33327,7 @@
     "id": "18125",
     "name": "Balogun",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t54"
   },
   {
     "id": "18126",
@@ -33369,7 +33369,7 @@
     "id": "18132",
     "name": "Cunha",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t12"
   },
   {
     "id": "18133",
@@ -33483,7 +33483,7 @@
     "id": "18151",
     "name": "Reynolds",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t59"
   },
   {
     "id": "18152",
@@ -33507,7 +33507,7 @@
     "id": "18155",
     "name": "Daramy",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t253"
   },
   {
     "id": "18156",
@@ -33531,7 +33531,7 @@
     "id": "18159",
     "name": "Nisbet",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t140"
   },
   {
     "id": "18160",
@@ -33555,7 +33555,7 @@
     "id": "18163",
     "name": "Yaremchuk",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t356"
   },
   {
     "id": "18164",
@@ -33597,7 +33597,7 @@
     "id": "18170",
     "name": "Hwang",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t236"
   },
   {
     "id": "18171",
@@ -33615,7 +33615,7 @@
     "id": "18173",
     "name": "Ralston",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t141"
   },
   {
     "id": "18174",
@@ -33639,7 +33639,7 @@
     "id": "18177",
     "name": "Bassey",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t8"
   },
   {
     "id": "18178",
@@ -33681,7 +33681,7 @@
     "id": "18184",
     "name": "Mário",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t70"
   },
   {
     "id": "18185",
@@ -33765,13 +33765,13 @@
     "id": "18198",
     "name": "Diatta",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "18199",
     "name": "Miranda",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t66"
   },
   {
     "id": "18200",
@@ -33819,13 +33819,13 @@
     "id": "18207",
     "name": "van Kaam",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t314"
   },
   {
     "id": "18208",
     "name": "Ngonge",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t616"
   },
   {
     "id": "18209",
@@ -33873,7 +33873,7 @@
     "id": "18216",
     "name": "Hernando",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t112"
   },
   {
     "id": "18217",
@@ -33909,7 +33909,7 @@
     "id": "18222",
     "name": "Quaresma",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "18223",
@@ -33951,19 +33951,19 @@
     "id": "18229",
     "name": "Singo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t218"
   },
   {
     "id": "18230",
     "name": "Mosquera",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t19"
   },
   {
     "id": "18231",
     "name": "Kilman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t17"
   },
   {
     "id": "18232",
@@ -34209,7 +34209,7 @@
     "id": "18272",
     "name": "Jones",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t597"
   },
   {
     "id": "18273",
@@ -34329,7 +34329,7 @@
     "id": "18292",
     "name": "McGree",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t30"
   },
   {
     "id": "18293",
@@ -34359,7 +34359,7 @@
     "id": "18297",
     "name": "Remiro",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t270"
   },
   {
     "id": "18298",
@@ -34389,7 +34389,7 @@
     "id": "18302",
     "name": "Giannoulis",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t214"
   },
   {
     "id": "18303",
@@ -34443,13 +34443,13 @@
     "id": "18311",
     "name": "Bidstrup",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t52"
   },
   {
     "id": "18312",
     "name": "Onyeka",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t24"
   },
   {
     "id": "18313",
@@ -34473,7 +34473,7 @@
     "id": "18316",
     "name": "Koopmeiners",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t198"
   },
   {
     "id": "18317",
@@ -34527,7 +34527,7 @@
     "id": "18325",
     "name": "Ramsay",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t151"
   },
   {
     "id": "18326",
@@ -34737,7 +34737,7 @@
     "id": "18360",
     "name": "Tymon",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t41"
   },
   {
     "id": "18361",
@@ -34761,7 +34761,7 @@
     "id": "18364",
     "name": "Doughty",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t261"
   },
   {
     "id": "18365",
@@ -34875,7 +34875,7 @@
     "id": "18383",
     "name": "Ghiglione",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t628"
   },
   {
     "id": "18384",
@@ -34923,19 +34923,19 @@
     "id": "18391",
     "name": "Familia-Castillo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t319"
   },
   {
     "id": "18392",
     "name": "Stryjek",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t147"
   },
   {
     "id": "18393",
     "name": "Sanderson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t26"
   },
   {
     "id": "18394",
@@ -34953,7 +34953,7 @@
     "id": "18396",
     "name": "Kersten",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t316"
   },
   {
     "id": "18397",
@@ -34977,7 +34977,7 @@
     "id": "18400",
     "name": "Reijnders",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t508"
   },
   {
     "id": "18401",
@@ -35037,13 +35037,13 @@
     "id": "18410",
     "name": "Ibrain Morris Luís",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t28"
   },
   {
     "id": "18411",
     "name": "Cuenca",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t8"
   },
   {
     "id": "18412",
@@ -35187,7 +35187,7 @@
     "id": "18435",
     "name": "Yates",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t32"
   },
   {
     "id": "18436",
@@ -35433,7 +35433,7 @@
     "id": "18476",
     "name": "Maguire",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t213"
   },
   {
     "id": "18477",
@@ -35481,7 +35481,7 @@
     "id": "18484",
     "name": "Anderson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t603"
   },
   {
     "id": "18485",
@@ -35583,7 +35583,7 @@
     "id": "18501",
     "name": "Maynard-Brewer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t40"
   },
   {
     "id": "18502",
@@ -35655,7 +35655,7 @@
     "id": "18513",
     "name": "Dias Fernandes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "18514",
@@ -35709,7 +35709,7 @@
     "id": "18522",
     "name": "Vivian",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t103"
   },
   {
     "id": "18523",
@@ -35721,7 +35721,7 @@
     "id": "18524",
     "name": "Zarraga",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t83"
   },
   {
     "id": "18525",
@@ -35763,7 +35763,7 @@
     "id": "18531",
     "name": "Torrente",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t48"
   },
   {
     "id": "18532",
@@ -35817,7 +35817,7 @@
     "id": "18540",
     "name": "Samardžić",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t329"
   },
   {
     "id": "18541",
@@ -35865,7 +35865,7 @@
     "id": "18548",
     "name": "Vignato",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "18549",
@@ -35877,7 +35877,7 @@
     "id": "18550",
     "name": "Improta",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "18551",
@@ -36045,7 +36045,7 @@
     "id": "18578",
     "name": "Majer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t203"
   },
   {
     "id": "18579",
@@ -36105,7 +36105,7 @@
     "id": "18588",
     "name": "Magnin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "18589",
@@ -36117,7 +36117,7 @@
     "id": "18590",
     "name": "Maeda",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t28"
   },
   {
     "id": "18591",
@@ -36129,7 +36129,7 @@
     "id": "18592",
     "name": "Hatate",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t5"
   },
   {
     "id": "18593",
@@ -36291,7 +36291,7 @@
     "id": "18620",
     "name": "Torró",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "18621",
@@ -36345,7 +36345,7 @@
     "id": "18629",
     "name": "Chardonnet",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "18630",
@@ -36411,13 +36411,13 @@
     "id": "18640",
     "name": "Sarr",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t73"
   },
   {
     "id": "18641",
     "name": "Traoré",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t19"
   },
   {
     "id": "18642",
@@ -36585,7 +36585,7 @@
     "id": "18669",
     "name": "Touré",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t79"
   },
   {
     "id": "18670",
@@ -36645,7 +36645,7 @@
     "id": "18679",
     "name": "Hilgers",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t316"
   },
   {
     "id": "18680",
@@ -36687,7 +36687,7 @@
     "id": "18686",
     "name": "Ugalde",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t242"
   },
   {
     "id": "18687",
@@ -36705,7 +36705,7 @@
     "id": "18689",
     "name": "de Lange",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t53"
   },
   {
     "id": "18690",
@@ -36849,7 +36849,7 @@
     "id": "18713",
     "name": "de Keijzer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t314"
   },
   {
     "id": "18714",
@@ -36885,7 +36885,7 @@
     "id": "18719",
     "name": "Emegha",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t6"
   },
   {
     "id": "18720",
@@ -36915,7 +36915,7 @@
     "id": "18724",
     "name": "Odgaard",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t66"
   },
   {
     "id": "18725",
@@ -37035,7 +37035,7 @@
     "id": "18744",
     "name": "Kabangu",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t145"
   },
   {
     "id": "18745",
@@ -37113,7 +37113,7 @@
     "id": "18757",
     "name": "McNamara",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t426"
   },
   {
     "id": "18758",
@@ -37137,7 +37137,7 @@
     "id": "18761",
     "name": "van Osch",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "18762",
@@ -37155,7 +37155,7 @@
     "id": "18764",
     "name": "Flemming",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t28"
   },
   {
     "id": "18765",
@@ -37257,7 +37257,7 @@
     "id": "18781",
     "name": "Mykolenko",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t7"
   },
   {
     "id": "18782",
@@ -37299,7 +37299,7 @@
     "id": "18788",
     "name": "Laird",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t2"
   },
   {
     "id": "18789",
@@ -37407,7 +37407,7 @@
     "id": "18806",
     "name": "Musaba",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t259"
   },
   {
     "id": "18807",
@@ -37419,7 +37419,7 @@
     "id": "18808",
     "name": "Nygren",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t141"
   },
   {
     "id": "18809",
@@ -37497,19 +37497,19 @@
     "id": "18821",
     "name": "Pring",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t22"
   },
   {
     "id": "18822",
     "name": "Scott",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t486"
   },
   {
     "id": "18823",
     "name": "Tanner",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t22"
   },
   {
     "id": "18824",
@@ -37521,7 +37521,7 @@
     "id": "18825",
     "name": "O'Leary",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t43"
   },
   {
     "id": "18826",
@@ -37545,7 +37545,7 @@
     "id": "18829",
     "name": "Ng",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t23"
   },
   {
     "id": "18830",
@@ -37695,7 +37695,7 @@
     "id": "18854",
     "name": "Buchanan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t2"
   },
   {
     "id": "18855",
@@ -37761,7 +37761,7 @@
     "id": "18865",
     "name": "Latibeaudiere",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t24"
   },
   {
     "id": "18866",
@@ -37839,7 +37839,7 @@
     "id": "18878",
     "name": "Maatsen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t1"
   },
   {
     "id": "18879",
@@ -37869,7 +37869,7 @@
     "id": "18883",
     "name": "Reid",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t429"
   },
   {
     "id": "18884",
@@ -37959,19 +37959,19 @@
     "id": "18898",
     "name": "Iversen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t35"
   },
   {
     "id": "18899",
     "name": "Riis",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t29"
   },
   {
     "id": "18900",
     "name": "Hughes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t35"
   },
   {
     "id": "18901",
@@ -37989,7 +37989,7 @@
     "id": "18903",
     "name": "Archer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "18904",
@@ -38037,7 +38037,7 @@
     "id": "18911",
     "name": "Bazunu",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t4"
   },
   {
     "id": "18912",
@@ -38157,7 +38157,7 @@
     "id": "18931",
     "name": "Nagy",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t383"
   },
   {
     "id": "18932",
@@ -38181,7 +38181,7 @@
     "id": "18935",
     "name": "Laurent",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t5"
   },
   {
     "id": "18936",
@@ -38235,7 +38235,7 @@
     "id": "18944",
     "name": "Adebayo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t22"
   },
   {
     "id": "18945",
@@ -38487,7 +38487,7 @@
     "id": "18986",
     "name": "Navarro",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t343"
   },
   {
     "id": "18987",
@@ -38511,7 +38511,7 @@
     "id": "18990",
     "name": "de Souza",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "18991",
@@ -38571,7 +38571,7 @@
     "id": "19000",
     "name": "Júnior",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t120"
   },
   {
     "id": "19001",
@@ -38817,7 +38817,7 @@
     "id": "19041",
     "name": "Caicedo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t6"
   },
   {
     "id": "19042",
@@ -38841,7 +38841,7 @@
     "id": "19045",
     "name": "Longman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "19046",
@@ -38961,7 +38961,7 @@
     "id": "19065",
     "name": "Jebbison",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t486"
   },
   {
     "id": "19066",
@@ -39057,7 +39057,7 @@
     "id": "19081",
     "name": "Graham",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t142"
   },
   {
     "id": "19082",
@@ -39339,7 +39339,7 @@
     "id": "19128",
     "name": "Ignatenko",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t356"
   },
   {
     "id": "19129",
@@ -39374,8 +39374,8 @@
   {
     "id": "19134",
     "name": "Providence",
-    "club": null,
-    "club_code": null
+    "club": "Haiti",
+    "club_code": "t412"
   },
   {
     "id": "19135",
@@ -39399,7 +39399,7 @@
     "id": "19138",
     "name": "Sandler",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t315"
   },
   {
     "id": "19139",
@@ -39435,7 +39435,7 @@
     "id": "19144",
     "name": "Arcanjo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t534"
   },
   {
     "id": "19145",
@@ -39549,7 +39549,7 @@
     "id": "19164",
     "name": "Diaby",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t481"
   },
   {
     "id": "19165",
@@ -39585,7 +39585,7 @@
     "id": "19170",
     "name": "Harwood-Bellis",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t1"
   },
   {
     "id": "19171",
@@ -39645,7 +39645,7 @@
     "id": "19180",
     "name": "Morutan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t358"
   },
   {
     "id": "19181",
@@ -39699,7 +39699,7 @@
     "id": "19189",
     "name": "Doukouré",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "19190",
@@ -39891,7 +39891,7 @@
     "id": "19221",
     "name": "López",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t384"
   },
   {
     "id": "19222",
@@ -39939,7 +39939,7 @@
     "id": "19229",
     "name": "Rus",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t358"
   },
   {
     "id": "19230",
@@ -39987,7 +39987,7 @@
     "id": "19237",
     "name": "Makoun",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t240"
   },
   {
     "id": "19238",
@@ -40119,7 +40119,7 @@
     "id": "19259",
     "name": "Bennette",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t242"
   },
   {
     "id": "19260",
@@ -40293,7 +40293,7 @@
     "id": "19288",
     "name": "Vargas",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t116"
   },
   {
     "id": "19289",
@@ -40431,7 +40431,7 @@
     "id": "19311",
     "name": "Thorstvedt",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t64"
   },
   {
     "id": "19312",
@@ -40461,7 +40461,7 @@
     "id": "19316",
     "name": "Balkovec",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t251"
   },
   {
     "id": "19317",
@@ -40509,7 +40509,7 @@
     "id": "19324",
     "name": "Elšnik",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t251"
   },
   {
     "id": "19325",
@@ -40761,7 +40761,7 @@
     "id": "19367",
     "name": "Abdelmonem",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t57"
   },
   {
     "id": "19368",
@@ -40797,7 +40797,7 @@
     "id": "19373",
     "name": "Fatouh",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t216"
   },
   {
     "id": "19374",
@@ -40815,7 +40815,7 @@
     "id": "19376",
     "name": "Lasheen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t216"
   },
   {
     "id": "19377",
@@ -40971,7 +40971,7 @@
     "id": "19403",
     "name": "Lang",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t77"
   },
   {
     "id": "19404",
@@ -40989,7 +40989,7 @@
     "id": "19406",
     "name": "Sykes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t261"
   },
   {
     "id": "19407",
@@ -41067,7 +41067,7 @@
     "id": "19420",
     "name": "Campbell",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t150"
   },
   {
     "id": "19421",
@@ -41193,7 +41193,7 @@
     "id": "19441",
     "name": "Begraoui",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t527"
   },
   {
     "id": "19442",
@@ -41301,7 +41301,7 @@
     "id": "19459",
     "name": "Austin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t16"
   },
   {
     "id": "19460",
@@ -41373,7 +41373,7 @@
     "id": "19471",
     "name": "Rowe",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t329"
   },
   {
     "id": "19472",
@@ -41439,7 +41439,7 @@
     "id": "19482",
     "name": "Greenwood",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t22"
   },
   {
     "id": "19483",
@@ -41475,7 +41475,7 @@
     "id": "19488",
     "name": "Ferguson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t229"
   },
   {
     "id": "19489",
@@ -41757,7 +41757,7 @@
     "id": "19535",
     "name": "Serrano",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t103"
   },
   {
     "id": "19536",
@@ -41805,7 +41805,7 @@
     "id": "19543",
     "name": "Melamed",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "19544",
@@ -41895,13 +41895,13 @@
     "id": "19558",
     "name": "Vázquez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t119"
   },
   {
     "id": "19559",
     "name": "Tárrega",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t119"
   },
   {
     "id": "19560",
@@ -41955,7 +41955,7 @@
     "id": "19568",
     "name": "González",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "19569",
@@ -42171,7 +42171,7 @@
     "id": "19604",
     "name": "Pinsoglio",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t73"
   },
   {
     "id": "19605",
@@ -42219,7 +42219,7 @@
     "id": "19612",
     "name": "Maldini",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t67"
   },
   {
     "id": "19613",
@@ -42237,7 +42237,7 @@
     "id": "19615",
     "name": "Bove",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "19616",
@@ -42261,7 +42261,7 @@
     "id": "19619",
     "name": "Afena-Gyan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t215"
   },
   {
     "id": "19620",
@@ -42327,7 +42327,7 @@
     "id": "19630",
     "name": "Coppola",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t121"
   },
   {
     "id": "19631",
@@ -42405,7 +42405,7 @@
     "id": "19643",
     "name": "Pietra",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "19644",
@@ -42543,7 +42543,7 @@
     "id": "19666",
     "name": "Baldé",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t51"
   },
   {
     "id": "19667",
@@ -42567,7 +42567,7 @@
     "id": "19670",
     "name": "Soumano",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t233"
   },
   {
     "id": "19671",
@@ -42621,7 +42621,7 @@
     "id": "19679",
     "name": "Ngapandouetnbu",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t55"
   },
   {
     "id": "19680",
@@ -42723,7 +42723,7 @@
     "id": "19696",
     "name": "Boulhendi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t57"
   },
   {
     "id": "19697",
@@ -42765,7 +42765,7 @@
     "id": "19703",
     "name": "Michut",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t601"
   },
   {
     "id": "19704",
@@ -42981,7 +42981,7 @@
     "id": "19739",
     "name": "Lacroix",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t338"
   },
   {
     "id": "19740",
@@ -42993,7 +42993,7 @@
     "id": "19741",
     "name": "Descamps",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t52"
   },
   {
     "id": "19742",
@@ -43071,7 +43071,7 @@
     "id": "19754",
     "name": "Reus",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t145"
   },
   {
     "id": "19755",
@@ -43173,7 +43173,7 @@
     "id": "19771",
     "name": "van der Gouw",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t531"
   },
   {
     "id": "19772",
@@ -43275,7 +43275,7 @@
     "id": "19788",
     "name": "Meijer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t81"
   },
   {
     "id": "19789",
@@ -43305,7 +43305,7 @@
     "id": "19793",
     "name": "Nunumete",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "19794",
@@ -43431,13 +43431,13 @@
     "id": "19814",
     "name": "Spenkelink",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t319"
   },
   {
     "id": "19815",
     "name": "Kuijpers",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t319"
   },
   {
     "id": "19816",
@@ -43485,13 +43485,13 @@
     "id": "19823",
     "name": "Meissen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "19824",
     "name": "Gadellaa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t311"
   },
   {
     "id": "19825",
@@ -43557,7 +43557,7 @@
     "id": "19835",
     "name": "Lopes Xavier",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t650"
   },
   {
     "id": "19836",
@@ -43737,7 +43737,7 @@
     "id": "19865",
     "name": "Bastos",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "19866",
@@ -43809,13 +43809,13 @@
     "id": "19877",
     "name": "Biai",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "19878",
     "name": "Nabian",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "19879",
@@ -43887,7 +43887,7 @@
     "id": "19890",
     "name": "Okoh",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t256"
   },
   {
     "id": "19892",
@@ -43911,7 +43911,7 @@
     "id": "19896",
     "name": "Ünüvar",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t308"
   },
   {
     "id": "19897",
@@ -43953,7 +43953,7 @@
     "id": "19904",
     "name": "Lavia",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t6"
   },
   {
     "id": "19905",
@@ -44025,13 +44025,13 @@
     "id": "19917",
     "name": "Schlager",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t32"
   },
   {
     "id": "19918",
     "name": "Mangala",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t108"
   },
   {
     "id": "19919",
@@ -44043,7 +44043,7 @@
     "id": "19920",
     "name": "Kobel",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t256"
   },
   {
     "id": "19921",
@@ -44067,7 +44067,7 @@
     "id": "19924",
     "name": "Lucumí",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t73"
   },
   {
     "id": "19925",
@@ -44121,7 +44121,7 @@
     "id": "19935",
     "name": "Mirani",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t314"
   },
   {
     "id": "19936",
@@ -44157,7 +44157,7 @@
     "id": "19941",
     "name": "Oristanio",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t432"
   },
   {
     "id": "19942",
@@ -44217,7 +44217,7 @@
     "id": "19952",
     "name": "Ravanelli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t81"
   },
   {
     "id": "19954",
@@ -44319,7 +44319,7 @@
     "id": "19970",
     "name": "Alcaraz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t7"
   },
   {
     "id": "19971",
@@ -44427,7 +44427,7 @@
     "id": "19988",
     "name": "Krejčí",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t19"
   },
   {
     "id": "19989",
@@ -44463,7 +44463,7 @@
     "id": "19994",
     "name": "Okonkwo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t426"
   },
   {
     "id": "19995",
@@ -44475,7 +44475,7 @@
     "id": "19996",
     "name": "Edwards",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t36"
   },
   {
     "id": "19997",
@@ -44685,7 +44685,7 @@
     "id": "20031",
     "name": "Olusanya",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t140"
   },
   {
     "id": "20032",
@@ -44703,7 +44703,7 @@
     "id": "20034",
     "name": "Richards",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t25"
   },
   {
     "id": "20035",
@@ -44793,7 +44793,7 @@
     "id": "20049",
     "name": "Driouech",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t430"
   },
   {
     "id": "20050",
@@ -44919,7 +44919,7 @@
     "id": "20070",
     "name": "Poloni",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t607"
   },
   {
     "id": "20071",
@@ -44991,7 +44991,7 @@
     "id": "20082",
     "name": "Batista Santos",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "20083",
@@ -45003,7 +45003,7 @@
     "id": "20084",
     "name": "Moura",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t536"
   },
   {
     "id": "20085",
@@ -45087,13 +45087,13 @@
     "id": "20098",
     "name": "Loureiro da Costa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "20099",
     "name": "Amaral",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t531"
   },
   {
     "id": "20100",
@@ -45177,7 +45177,7 @@
     "id": "20113",
     "name": "Lomboto",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t531"
   },
   {
     "id": "20114",
@@ -45267,7 +45267,7 @@
     "id": "20128",
     "name": "Cirkin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t36"
   },
   {
     "id": "20129",
@@ -45357,7 +45357,7 @@
     "id": "20143",
     "name": "Cordeiro dos Santos",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t70"
   },
   {
     "id": "20144",
@@ -45429,7 +45429,7 @@
     "id": "20155",
     "name": "van Gelderen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t319"
   },
   {
     "id": "20156",
@@ -45447,7 +45447,7 @@
     "id": "20158",
     "name": "Shein",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t13"
   },
   {
     "id": "20159",
@@ -45471,13 +45471,13 @@
     "id": "20162",
     "name": "Djaló",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t103"
   },
   {
     "id": "20163",
     "name": "Bah",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t189"
   },
   {
     "id": "20164",
@@ -45567,7 +45567,7 @@
     "id": "20178",
     "name": "Abdelli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t53"
   },
   {
     "id": "20179",
@@ -45579,7 +45579,7 @@
     "id": "20180",
     "name": "Colpani",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t616"
   },
   {
     "id": "20181",
@@ -45609,7 +45609,7 @@
     "id": "20185",
     "name": "Ajiboye",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "20186",
@@ -45627,7 +45627,7 @@
     "id": "20188",
     "name": "Miovski",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t149"
   },
   {
     "id": "20189",
@@ -45639,7 +45639,7 @@
     "id": "20190",
     "name": "Kioso",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t608"
   },
   {
     "id": "20191",
@@ -45651,7 +45651,7 @@
     "id": "20192",
     "name": "Arcus",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t412"
   },
   {
     "id": "20193",
@@ -45705,7 +45705,7 @@
     "id": "20201",
     "name": "Saito",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t36"
   },
   {
     "id": "20202",
@@ -45741,7 +45741,7 @@
     "id": "20207",
     "name": "Edwards",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t328"
   },
   {
     "id": "20208",
@@ -45789,7 +45789,7 @@
     "id": "20215",
     "name": "Gómez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t343"
   },
   {
     "id": "20216",
@@ -45801,7 +45801,7 @@
     "id": "20217",
     "name": "Di Pardo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t81"
   },
   {
     "id": "20218",
@@ -45861,7 +45861,7 @@
     "id": "20228",
     "name": "Wildsmith",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t604"
   },
   {
     "id": "20229",
@@ -45975,7 +45975,7 @@
     "id": "20247",
     "name": "Kasumu",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t431"
   },
   {
     "id": "20248",
@@ -46047,7 +46047,7 @@
     "id": "20259",
     "name": "James",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t40"
   },
   {
     "id": "20260",
@@ -46137,13 +46137,13 @@
     "id": "20274",
     "name": "Milovanović",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t13"
   },
   {
     "id": "20275",
     "name": "Matondo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t146"
   },
   {
     "id": "20276",
@@ -46233,7 +46233,7 @@
     "id": "20290",
     "name": "Trusty",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t141"
   },
   {
     "id": "20291",
@@ -46359,7 +46359,7 @@
     "id": "20311",
     "name": "Lobry",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "20312",
@@ -46503,7 +46503,7 @@
     "id": "20335",
     "name": "Rubio",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t114"
   },
   {
     "id": "20336",
@@ -46593,7 +46593,7 @@
     "id": "20350",
     "name": "Guinness-Walker",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t140"
   },
   {
     "id": "20351",
@@ -46611,7 +46611,7 @@
     "id": "20353",
     "name": "Ito",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t227"
   },
   {
     "id": "20354",
@@ -46671,7 +46671,7 @@
     "id": "20363",
     "name": "Salah-Eddine",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t228"
   },
   {
     "id": "20364",
@@ -46683,7 +46683,7 @@
     "id": "20365",
     "name": "McAtee",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t4"
   },
   {
     "id": "20366",
@@ -46701,7 +46701,7 @@
     "id": "20368",
     "name": "Dobbin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t326"
   },
   {
     "id": "20369",
@@ -46737,7 +46737,7 @@
     "id": "20374",
     "name": "van den Berg",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t311"
   },
   {
     "id": "20375",
@@ -46809,7 +46809,7 @@
     "id": "20387",
     "name": "Paciencia",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "20388",
@@ -46947,7 +46947,7 @@
     "id": "20410",
     "name": "Tabuaço",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "20411",
@@ -47289,7 +47289,7 @@
     "id": "20467",
     "name": "Natário Ferreira",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "20468",
@@ -47361,7 +47361,7 @@
     "id": "20479",
     "name": "Oliveira",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "20480",
@@ -47385,7 +47385,7 @@
     "id": "20483",
     "name": "Silva",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t343"
   },
   {
     "id": "20484",
@@ -47613,7 +47613,7 @@
     "id": "20521",
     "name": "Valido",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t536"
   },
   {
     "id": "20522",
@@ -47625,7 +47625,7 @@
     "id": "20523",
     "name": "Fernandes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "20524",
@@ -47859,7 +47859,7 @@
     "id": "20562",
     "name": "Zirkzee",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t12"
   },
   {
     "id": "20563",
@@ -47949,7 +47949,7 @@
     "id": "20577",
     "name": "Alexandropoulos",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t214"
   },
   {
     "id": "20578",
@@ -48009,7 +48009,7 @@
     "id": "20587",
     "name": "Hirst",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t14"
   },
   {
     "id": "20588",
@@ -48021,7 +48021,7 @@
     "id": "20589",
     "name": "Mambimbi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t449"
   },
   {
     "id": "20590",
@@ -48093,7 +48093,7 @@
     "id": "20601",
     "name": "Richardson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t449"
   },
   {
     "id": "20602",
@@ -48261,13 +48261,13 @@
     "id": "20629",
     "name": "Beyer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t5"
   },
   {
     "id": "20630",
     "name": "Vale",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t36"
   },
   {
     "id": "20631",
@@ -48297,7 +48297,7 @@
     "id": "20635",
     "name": "Phillips",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "20636",
@@ -48345,7 +48345,7 @@
     "id": "20643",
     "name": "Cardoso",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "20644",
@@ -48369,7 +48369,7 @@
     "id": "20647",
     "name": "Arconte",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t261"
   },
   {
     "id": "20648",
@@ -48597,7 +48597,7 @@
     "id": "20685",
     "name": "Read",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t307"
   },
   {
     "id": "20686",
@@ -48615,7 +48615,7 @@
     "id": "20688",
     "name": "van Duijl",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t482"
   },
   {
     "id": "20689",
@@ -48783,7 +48783,7 @@
     "id": "20716",
     "name": "Zinga",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "20717",
@@ -48837,7 +48837,7 @@
     "id": "20725",
     "name": "Sinayoko",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t121"
   },
   {
     "id": "20726",
@@ -48903,7 +48903,7 @@
     "id": "20736",
     "name": "Kamdem",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t211"
   },
   {
     "id": "20737",
@@ -48927,7 +48927,7 @@
     "id": "20740",
     "name": "Massolin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t67"
   },
   {
     "id": "20741",
@@ -48975,7 +48975,7 @@
     "id": "20748",
     "name": "Meïté",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t53"
   },
   {
     "id": "20749",
@@ -49017,7 +49017,7 @@
     "id": "20755",
     "name": "Cathline",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t311"
   },
   {
     "id": "20756",
@@ -49083,7 +49083,7 @@
     "id": "20766",
     "name": "Agbadou",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t218"
   },
   {
     "id": "20767",
@@ -49167,7 +49167,7 @@
     "id": "20780",
     "name": "Keben",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "20781",
@@ -49191,13 +49191,13 @@
     "id": "20784",
     "name": "Jungdal",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t253"
   },
   {
     "id": "20785",
     "name": "Raimondo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t519"
   },
   {
     "id": "20786",
@@ -49233,7 +49233,7 @@
     "id": "20791",
     "name": "Degli Innocenti",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t496"
   },
   {
     "id": "20792",
@@ -49353,7 +49353,7 @@
     "id": "20811",
     "name": "Birindelli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t616"
   },
   {
     "id": "20812",
@@ -49389,7 +49389,7 @@
     "id": "20817",
     "name": "Mota",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t616"
   },
   {
     "id": "20818",
@@ -49497,7 +49497,7 @@
     "id": "20835",
     "name": "Tantalocchi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "20836",
@@ -49581,7 +49581,7 @@
     "id": "20849",
     "name": "Ramazani",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t5"
   },
   {
     "id": "20850",
@@ -49617,7 +49617,7 @@
     "id": "20855",
     "name": "Morcillo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "20856",
@@ -49701,7 +49701,7 @@
     "id": "20869",
     "name": "Bueno",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t217"
   },
   {
     "id": "20870",
@@ -49725,7 +49725,7 @@
     "id": "20873",
     "name": "Ibáñez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t539"
   },
   {
     "id": "20874",
@@ -49743,7 +49743,7 @@
     "id": "20876",
     "name": "Martín",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t112"
   },
   {
     "id": "20877",
@@ -49809,7 +49809,7 @@
     "id": "20887",
     "name": "Barron",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t30"
   },
   {
     "id": "20888",
@@ -49893,7 +49893,7 @@
     "id": "20901",
     "name": "Lyons",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t140"
   },
   {
     "id": "20902",
@@ -49905,7 +49905,7 @@
     "id": "20903",
     "name": "Walker",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "20904",
@@ -49941,7 +49941,7 @@
     "id": "20909",
     "name": "Connelly",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t148"
   },
   {
     "id": "20910",
@@ -50025,7 +50025,7 @@
     "id": "20923",
     "name": "James",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t19"
   },
   {
     "id": "20924",
@@ -50103,7 +50103,7 @@
     "id": "20936",
     "name": "Moore",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t604"
   },
   {
     "id": "20937",
@@ -50115,7 +50115,7 @@
     "id": "20938",
     "name": "Hamilton",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t21"
   },
   {
     "id": "20939",
@@ -50181,7 +50181,7 @@
     "id": "20949",
     "name": "Bilokapic",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t26"
   },
   {
     "id": "20950",
@@ -50205,7 +50205,7 @@
     "id": "20953",
     "name": "Williams",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t37"
   },
   {
     "id": "20954",
@@ -50259,7 +50259,7 @@
     "id": "20962",
     "name": "Gibbs",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t35"
   },
   {
     "id": "20963",
@@ -50313,7 +50313,7 @@
     "id": "20971",
     "name": "Abrefa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t37"
   },
   {
     "id": "20972",
@@ -50349,7 +50349,7 @@
     "id": "20977",
     "name": "Ndiaye",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t11"
   },
   {
     "id": "20978",
@@ -50427,7 +50427,7 @@
     "id": "20990",
     "name": "Pollock",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "20991",
@@ -50439,7 +50439,7 @@
     "id": "20992",
     "name": "Gardner-Hickman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t2"
   },
   {
     "id": "20993",
@@ -50457,7 +50457,7 @@
     "id": "20995",
     "name": "Carragher",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t18"
   },
   {
     "id": "20996",
@@ -50469,7 +50469,7 @@
     "id": "20997",
     "name": "Chalmers",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t150"
   },
   {
     "id": "20998",
@@ -50631,7 +50631,7 @@
     "id": "21033",
     "name": "Issa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t216"
   },
   {
     "id": "21034",
@@ -50703,7 +50703,7 @@
     "id": "21045",
     "name": "Karlström",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t83"
   },
   {
     "id": "21046",
@@ -50727,7 +50727,7 @@
     "id": "21049",
     "name": "Schlager",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t360"
   },
   {
     "id": "21050",
@@ -50745,7 +50745,7 @@
     "id": "21052",
     "name": "Zelený",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t206"
   },
   {
     "id": "21053",
@@ -50847,7 +50847,7 @@
     "id": "21069",
     "name": "Sorescu",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t358"
   },
   {
     "id": "21070",
@@ -50859,7 +50859,7 @@
     "id": "21071",
     "name": "Olaru",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t358"
   },
   {
     "id": "21072",
@@ -50877,13 +50877,13 @@
     "id": "21074",
     "name": "Coman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t358"
   },
   {
     "id": "21075",
     "name": "Mlakar",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t251"
   },
   {
     "id": "21076",
@@ -50937,7 +50937,7 @@
     "id": "21084",
     "name": "Muñoz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t32"
   },
   {
     "id": "21085",
@@ -50949,7 +50949,7 @@
     "id": "21086",
     "name": "Durán",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t189"
   },
   {
     "id": "21087",
@@ -50985,7 +50985,7 @@
     "id": "21092",
     "name": "Osorio",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t25"
   },
   {
     "id": "21093",
@@ -51135,13 +51135,13 @@
     "id": "21117",
     "name": "Hernández",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t242"
   },
   {
     "id": "21118",
     "name": "Zamora",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t695"
   },
   {
     "id": "21119",
@@ -51207,7 +51207,7 @@
     "id": "21129",
     "name": "Sučić",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t270"
   },
   {
     "id": "21131",
@@ -51243,7 +51243,7 @@
     "id": "21137",
     "name": "Duranville",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t52"
   },
   {
     "id": "21139",
@@ -51255,7 +51255,7 @@
     "id": "21140",
     "name": "Trésor",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t5"
   },
   {
     "id": "21141",
@@ -51339,7 +51339,7 @@
     "id": "21162",
     "name": "Tagnaouti",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t228"
   },
   {
     "id": "21163",
@@ -51375,7 +51375,7 @@
     "id": "21168",
     "name": "Wilson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t242"
   },
   {
     "id": "21169",
@@ -51399,7 +51399,7 @@
     "id": "21172",
     "name": "Christensen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t70"
   },
   {
     "id": "21173",
@@ -51489,7 +51489,7 @@
     "id": "21187",
     "name": "Veiga",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t190"
   },
   {
     "id": "21188",
@@ -51513,7 +51513,7 @@
     "id": "21191",
     "name": "Johnston",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t141"
   },
   {
     "id": "21192",
@@ -51555,7 +51555,7 @@
     "id": "21198",
     "name": "Hackney",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t7"
   },
   {
     "id": "21199",
@@ -51765,7 +51765,7 @@
     "id": "21233",
     "name": "Lamba",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t60"
   },
   {
     "id": "21234",
@@ -51819,7 +51819,7 @@
     "id": "21242",
     "name": "Abass",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t215"
   },
   {
     "id": "21243",
@@ -51927,13 +51927,13 @@
     "id": "21263",
     "name": "Hazard",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t604"
   },
   {
     "id": "21264",
     "name": "Fotheringham",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t150"
   },
   {
     "id": "21266",
@@ -51951,7 +51951,7 @@
     "id": "21270",
     "name": "Rocha",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t610"
   },
   {
     "id": "21271",
@@ -51987,7 +51987,7 @@
     "id": "21277",
     "name": "Buchanan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t120"
   },
   {
     "id": "21278",
@@ -52023,7 +52023,7 @@
     "id": "21283",
     "name": "Bradley",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t144"
   },
   {
     "id": "21284",
@@ -52035,7 +52035,7 @@
     "id": "21286",
     "name": "Iling-Junior",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t4"
   },
   {
     "id": "21287",
@@ -52077,7 +52077,7 @@
     "id": "21293",
     "name": "Gannon-Doak",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t486"
   },
   {
     "id": "21294",
@@ -52089,7 +52089,7 @@
     "id": "21295",
     "name": "Iwata",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t2"
   },
   {
     "id": "21296",
@@ -52131,19 +52131,19 @@
     "id": "21302",
     "name": "Lokesa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t341"
   },
   {
     "id": "21303",
     "name": "Alemañ",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t335"
   },
   {
     "id": "21304",
     "name": "Sampsted",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t484"
   },
   {
     "id": "21305",
@@ -52245,7 +52245,7 @@
     "id": "21322",
     "name": "Sarará",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t530"
   },
   {
     "id": "21323",
@@ -52287,7 +52287,7 @@
     "id": "21329",
     "name": "Wehmeyer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t201"
   },
   {
     "id": "21330",
@@ -52341,7 +52341,7 @@
     "id": "21338",
     "name": "Dobre",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t358"
   },
   {
     "id": "21339",
@@ -52383,7 +52383,7 @@
     "id": "21345",
     "name": "Perkins",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t18"
   },
   {
     "id": "21346",
@@ -52395,7 +52395,7 @@
     "id": "21347",
     "name": "Wilson-Esbrand",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "21348",
@@ -52425,7 +52425,7 @@
     "id": "21352",
     "name": "Tengstedt",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t62"
   },
   {
     "id": "21353",
@@ -52491,7 +52491,7 @@
     "id": "21363",
     "name": "Turk",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t527"
   },
   {
     "id": "21364",
@@ -52557,7 +52557,7 @@
     "id": "21374",
     "name": "Tsygankov",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t196"
   },
   {
     "id": "21375",
@@ -52593,7 +52593,7 @@
     "id": "21380",
     "name": "Phillips",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t429"
   },
   {
     "id": "21381",
@@ -52623,7 +52623,7 @@
     "id": "21385",
     "name": "Cotter",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t229"
   },
   {
     "id": "21386",
@@ -52743,7 +52743,7 @@
     "id": "21406",
     "name": "McGuane",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t431"
   },
   {
     "id": "21407",
@@ -52935,7 +52935,7 @@
     "id": "21439",
     "name": "Chambers",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t10"
   },
   {
     "id": "21440",
@@ -53049,7 +53049,7 @@
     "id": "21458",
     "name": "Silva",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t189"
   },
   {
     "id": "21459",
@@ -53199,7 +53199,7 @@
     "id": "21483",
     "name": "Sahraoui",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t50"
   },
   {
     "id": "21484",
@@ -53217,7 +53217,7 @@
     "id": "21486",
     "name": "Zabarnyi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t58"
   },
   {
     "id": "21487",
@@ -53271,7 +53271,7 @@
     "id": "21495",
     "name": "Nogueira",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t534"
   },
   {
     "id": "21496",
@@ -53373,7 +53373,7 @@
     "id": "21512",
     "name": "Morgan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t43"
   },
   {
     "id": "21513",
@@ -53505,7 +53505,7 @@
     "id": "21534",
     "name": "Semedo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t688"
   },
   {
     "id": "21535",
@@ -53553,13 +53553,13 @@
     "id": "21542",
     "name": "Essugo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "21543",
     "name": "Tounkara",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t536"
   },
   {
     "id": "21544",
@@ -53637,7 +53637,7 @@
     "id": "21562",
     "name": "Ejuke",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t116"
   },
   {
     "id": "21564",
@@ -53721,13 +53721,13 @@
     "id": "21584",
     "name": "Gittens",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t6"
   },
   {
     "id": "21585",
     "name": "Saydee",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t18"
   },
   {
     "id": "21587",
@@ -53751,19 +53751,19 @@
     "id": "21590",
     "name": "Gibson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t35"
   },
   {
     "id": "21591",
     "name": "Astley",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t434"
   },
   {
     "id": "21592",
     "name": "Trafford",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t260"
   },
   {
     "id": "21594",
@@ -53847,7 +53847,7 @@
     "id": "21608",
     "name": "Brym",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t312"
   },
   {
     "id": "21609",
@@ -53889,7 +53889,7 @@
     "id": "21615",
     "name": "Solà",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "21616",
@@ -53907,7 +53907,7 @@
     "id": "21618",
     "name": "Prados",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t103"
   },
   {
     "id": "21619",
@@ -53973,7 +53973,7 @@
     "id": "21631",
     "name": "Llabrés",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "21632",
@@ -54093,7 +54093,7 @@
     "id": "21653",
     "name": "Pierozzi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t554"
   },
   {
     "id": "21654",
@@ -54111,7 +54111,7 @@
     "id": "21656",
     "name": "Esposito",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t64"
   },
   {
     "id": "21657",
@@ -54123,13 +54123,13 @@
     "id": "21659",
     "name": "Fabbian",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t79"
   },
   {
     "id": "21661",
     "name": "Gori",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "21662",
@@ -54171,7 +54171,7 @@
     "id": "21668",
     "name": "Iannoni",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t93"
   },
   {
     "id": "21670",
@@ -54213,7 +54213,7 @@
     "id": "21676",
     "name": "Paz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t64"
   },
   {
     "id": "21678",
@@ -54405,7 +54405,7 @@
     "id": "21725",
     "name": "Elimbi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "21726",
@@ -54495,7 +54495,7 @@
     "id": "21746",
     "name": "Benabid",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t228"
   },
   {
     "id": "21747",
@@ -54507,7 +54507,7 @@
     "id": "21748",
     "name": "Abqar",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t108"
   },
   {
     "id": "21749",
@@ -54531,7 +54531,7 @@
     "id": "21752",
     "name": "Jelert",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t449"
   },
   {
     "id": "21753",
@@ -54555,7 +54555,7 @@
     "id": "21756",
     "name": "Selvik",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t359"
   },
   {
     "id": "21757",
@@ -54567,7 +54567,7 @@
     "id": "21758",
     "name": "Gauci",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t694"
   },
   {
     "id": "21759",
@@ -54795,7 +54795,7 @@
     "id": "21804",
     "name": "Vidovšek",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t251"
   },
   {
     "id": "21805",
@@ -54867,13 +54867,13 @@
     "id": "21818",
     "name": "Amdouni",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t5"
   },
   {
     "id": "21822",
     "name": "Retegui",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "21823",
@@ -54903,7 +54903,7 @@
     "id": "21827",
     "name": "Morales",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t220"
   },
   {
     "id": "21828",
@@ -54921,13 +54921,13 @@
     "id": "21830",
     "name": "Vušković",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t203"
   },
   {
     "id": "21831",
     "name": "Chamorro",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t531"
   },
   {
     "id": "21832",
@@ -54975,7 +54975,7 @@
     "id": "21839",
     "name": "Castillo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t384"
   },
   {
     "id": "21840",
@@ -55161,7 +55161,7 @@
     "id": "21873",
     "name": "Charles",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t8"
   },
   {
     "id": "21876",
@@ -55185,7 +55185,7 @@
     "id": "21910",
     "name": "O'Donkor",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t608"
   },
   {
     "id": "21911",
@@ -55209,7 +55209,7 @@
     "id": "21914",
     "name": "Ondrejka",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t310"
   },
   {
     "id": "21915",
@@ -55251,7 +55251,7 @@
     "id": "21924",
     "name": "Guilherme",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "21925",
@@ -55353,7 +55353,7 @@
     "id": "21942",
     "name": "Waine",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t254"
   },
   {
     "id": "21943",
@@ -55431,7 +55431,7 @@
     "id": "21957",
     "name": "Ndaba",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t265"
   },
   {
     "id": "21958",
@@ -55443,7 +55443,7 @@
     "id": "21959",
     "name": "Yengi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t230"
   },
   {
     "id": "21960",
@@ -55485,7 +55485,7 @@
     "id": "21968",
     "name": "Gelli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t519"
   },
   {
     "id": "21970",
@@ -55647,7 +55647,7 @@
     "id": "21999",
     "name": "Gomis",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t433"
   },
   {
     "id": "22000",
@@ -55707,7 +55707,7 @@
     "id": "22011",
     "name": "Tribuzzi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "22012",
@@ -55893,7 +55893,7 @@
     "id": "22045",
     "name": "Redfern",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t213"
   },
   {
     "id": "22046",
@@ -55917,7 +55917,7 @@
     "id": "22049",
     "name": "Blasco",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22050",
@@ -55953,7 +55953,7 @@
     "id": "22056",
     "name": "Jiménez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "22057",
@@ -56007,7 +56007,7 @@
     "id": "22066",
     "name": "Sousa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "22067",
@@ -56091,7 +56091,7 @@
     "id": "22085",
     "name": "Valenti",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t79"
   },
   {
     "id": "22086",
@@ -56139,7 +56139,7 @@
     "id": "22093",
     "name": "Muscat",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t477"
   },
   {
     "id": "22095",
@@ -56211,7 +56211,7 @@
     "id": "22106",
     "name": "Figueiredo Henriques",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "22107",
@@ -56325,7 +56325,7 @@
     "id": "22125",
     "name": "Verheijen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "22126",
@@ -56355,7 +56355,7 @@
     "id": "22131",
     "name": "Alkain",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "22132",
@@ -56385,7 +56385,7 @@
     "id": "22136",
     "name": "Barbet",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22137",
@@ -56439,7 +56439,7 @@
     "id": "22145",
     "name": "Ritmeester van de Kamp",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t618"
   },
   {
     "id": "22146",
@@ -56499,7 +56499,7 @@
     "id": "22156",
     "name": "Gaspar",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t265"
   },
   {
     "id": "22157",
@@ -56655,7 +56655,7 @@
     "id": "22184",
     "name": "Ares",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "22185",
@@ -56673,7 +56673,7 @@
     "id": "22187",
     "name": "Deas",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t147"
   },
   {
     "id": "22188",
@@ -56751,7 +56751,7 @@
     "id": "22200",
     "name": "Aceves",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t114"
   },
   {
     "id": "22201",
@@ -56805,7 +56805,7 @@
     "id": "22209",
     "name": "Guerra",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t119"
   },
   {
     "id": "22211",
@@ -56871,7 +56871,7 @@
     "id": "22221",
     "name": "Diakité",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t218"
   },
   {
     "id": "22222",
@@ -56949,7 +56949,7 @@
     "id": "22234",
     "name": "Viviani",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "22235",
@@ -57021,7 +57021,7 @@
     "id": "22246",
     "name": "Pacheco",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "22247",
@@ -57039,7 +57039,7 @@
     "id": "22251",
     "name": "Kim",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t493"
   },
   {
     "id": "22252",
@@ -57087,7 +57087,7 @@
     "id": "22261",
     "name": "Batista",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t532"
   },
   {
     "id": "22262",
@@ -57105,7 +57105,7 @@
     "id": "22264",
     "name": "Breum",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t60"
   },
   {
     "id": "22265",
@@ -57129,13 +57129,13 @@
     "id": "22271",
     "name": "van de Ven",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t16"
   },
   {
     "id": "22272",
     "name": "Frigan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t79"
   },
   {
     "id": "22273",
@@ -57147,7 +57147,7 @@
     "id": "22274",
     "name": "Nuamah",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t52"
   },
   {
     "id": "22275",
@@ -57177,7 +57177,7 @@
     "id": "22280",
     "name": "Ibrahim",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t216"
   },
   {
     "id": "22281",
@@ -57249,37 +57249,37 @@
     "id": "22296",
     "name": "Janža",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t251"
   },
   {
     "id": "22298",
     "name": "Koopmans",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t601"
   },
   {
     "id": "22299",
     "name": "Puch-Herrantz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t250"
   },
   {
     "id": "22300",
     "name": "Pires",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t650"
   },
   {
     "id": "22301",
     "name": "Touho",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22302",
     "name": "Lutin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22303",
@@ -57291,7 +57291,7 @@
     "id": "22304",
     "name": "Kaïboué",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22305",
@@ -57303,7 +57303,7 @@
     "id": "22306",
     "name": "Jones",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t426"
   },
   {
     "id": "22307",
@@ -57321,7 +57321,7 @@
     "id": "22309",
     "name": "Collins",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t431"
   },
   {
     "id": "22310",
@@ -57339,7 +57339,7 @@
     "id": "22312",
     "name": "Marcandalli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t71"
   },
   {
     "id": "22313",
@@ -57489,7 +57489,7 @@
     "id": "22337",
     "name": "Alves Santana",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t530"
   },
   {
     "id": "22338",
@@ -57525,7 +57525,7 @@
     "id": "22343",
     "name": "Ogawa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t227"
   },
   {
     "id": "22344",
@@ -57603,13 +57603,13 @@
     "id": "22356",
     "name": "Maximiano Rodrigo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t536"
   },
   {
     "id": "22357",
     "name": "Armougom",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22358",
@@ -57687,7 +57687,7 @@
     "id": "22370",
     "name": "Sommariva",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t71"
   },
   {
     "id": "22371",
@@ -57699,7 +57699,7 @@
     "id": "22372",
     "name": "Arambarri",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "22373",
@@ -57747,7 +57747,7 @@
     "id": "22380",
     "name": "Valles",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t333"
   },
   {
     "id": "22381",
@@ -57783,7 +57783,7 @@
     "id": "22386",
     "name": "van de Looi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t598"
   },
   {
     "id": "22387",
@@ -57825,7 +57825,7 @@
     "id": "22393",
     "name": "Nikièma",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t313"
   },
   {
     "id": "22394",
@@ -57867,7 +57867,7 @@
     "id": "22400",
     "name": "Delpech",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22401",
@@ -57891,13 +57891,13 @@
     "id": "22404",
     "name": "Barjonas",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t213"
   },
   {
     "id": "22405",
     "name": "O'Hara",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t213"
   },
   {
     "id": "22406",
@@ -57915,7 +57915,7 @@
     "id": "22408",
     "name": "Coco",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t432"
   },
   {
     "id": "22409",
@@ -57957,7 +57957,7 @@
     "id": "22415",
     "name": "Clemente",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "22416",
@@ -57993,7 +57993,7 @@
     "id": "22422",
     "name": "Cruz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t106"
   },
   {
     "id": "22423",
@@ -58089,7 +58089,7 @@
     "id": "22439",
     "name": "Neghli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t261"
   },
   {
     "id": "22440",
@@ -58125,7 +58125,7 @@
     "id": "22445",
     "name": "Yegoian",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "22446",
@@ -58245,13 +58245,13 @@
     "id": "22465",
     "name": "Velanas",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t352"
   },
   {
     "id": "22466",
     "name": "El Aynaoui",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t228"
   },
   {
     "id": "22467",
@@ -58419,13 +58419,13 @@
     "id": "22494",
     "name": "Sanches Fernandes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t431"
   },
   {
     "id": "22495",
     "name": "Blake",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t311"
   },
   {
     "id": "22496",
@@ -58437,13 +58437,13 @@
     "id": "22497",
     "name": "Meerdink",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t198"
   },
   {
     "id": "22498",
     "name": "Schouten",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t198"
   },
   {
     "id": "22499",
@@ -58455,7 +58455,7 @@
     "id": "22500",
     "name": "Slimane",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t259"
   },
   {
     "id": "22501",
@@ -58491,7 +58491,7 @@
     "id": "22507",
     "name": "Soriano",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t106"
   },
   {
     "id": "22508",
@@ -58617,7 +58617,7 @@
     "id": "22531",
     "name": "Boateng",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t34"
   },
   {
     "id": "22532",
@@ -58641,7 +58641,7 @@
     "id": "22535",
     "name": "Gbane",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t218"
   },
   {
     "id": "22536",
@@ -58671,7 +58671,7 @@
     "id": "22540",
     "name": "Ndiaye",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t449"
   },
   {
     "id": "22541",
@@ -58719,7 +58719,7 @@
     "id": "22548",
     "name": "De Norre",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t261"
   },
   {
     "id": "22549",
@@ -58767,7 +58767,7 @@
     "id": "22556",
     "name": "Arblaster",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t39"
   },
   {
     "id": "22557",
@@ -58815,7 +58815,7 @@
     "id": "22564",
     "name": "Girelli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "22565",
@@ -58989,7 +58989,7 @@
     "id": "22593",
     "name": "Hwang",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t190"
   },
   {
     "id": "22594",
@@ -59013,7 +59013,7 @@
     "id": "22597",
     "name": "Seol",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t236"
   },
   {
     "id": "22598",
@@ -59097,7 +59097,7 @@
     "id": "22611",
     "name": "Fofana",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t265"
   },
   {
     "id": "22613",
@@ -59193,7 +59193,7 @@
     "id": "22628",
     "name": "Rey",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t272"
   },
   {
     "id": "22629",
@@ -59259,7 +59259,7 @@
     "id": "22639",
     "name": "Machado",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "22640",
@@ -59451,7 +59451,7 @@
     "id": "22673",
     "name": "Balcombe",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t493"
   },
   {
     "id": "22674",
@@ -59499,7 +59499,7 @@
     "id": "22681",
     "name": "Lella",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t93"
   },
   {
     "id": "22682",
@@ -59535,7 +59535,7 @@
     "id": "22687",
     "name": "Angori",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t634"
   },
   {
     "id": "22688",
@@ -59649,7 +59649,7 @@
     "id": "22706",
     "name": "Marín",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t270"
   },
   {
     "id": "22707",
@@ -59697,7 +59697,7 @@
     "id": "22714",
     "name": "Lô",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t233"
   },
   {
     "id": "22715",
@@ -59715,7 +59715,7 @@
     "id": "22718",
     "name": "Joujou",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t483"
   },
   {
     "id": "22719",
@@ -59781,7 +59781,7 @@
     "id": "22729",
     "name": "Belloumi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t9"
   },
   {
     "id": "22730",
@@ -59955,7 +59955,7 @@
     "id": "22758",
     "name": "Atta",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t70"
   },
   {
     "id": "22759",
@@ -59997,7 +59997,7 @@
     "id": "22765",
     "name": "Livolant",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t610"
   },
   {
     "id": "22766",
@@ -60015,7 +60015,7 @@
     "id": "22769",
     "name": "Montfort",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22770",
@@ -60135,7 +60135,7 @@
     "id": "22789",
     "name": "Valentín",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t35"
   },
   {
     "id": "22790",
@@ -60183,13 +60183,13 @@
     "id": "22797",
     "name": "de la Fuente",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t272"
   },
   {
     "id": "22798",
     "name": "Kochorashvili",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t116"
   },
   {
     "id": "22799",
@@ -60291,13 +60291,13 @@
     "id": "22816",
     "name": "Díaz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t334"
   },
   {
     "id": "22817",
     "name": "Green",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "22818",
@@ -60321,7 +60321,7 @@
     "id": "22821",
     "name": "Schmidt",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t62"
   },
   {
     "id": "22822",
@@ -60357,7 +60357,7 @@
     "id": "22827",
     "name": "Benhaim",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22828",
@@ -60369,7 +60369,7 @@
     "id": "22829",
     "name": "Puche",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t526"
   },
   {
     "id": "22830",
@@ -60525,13 +60525,13 @@
     "id": "22856",
     "name": "Ulisses",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "22857",
     "name": "de Souza",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t333"
   },
   {
     "id": "22858",
@@ -60609,7 +60609,7 @@
     "id": "22871",
     "name": "Mwanga",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t449"
   },
   {
     "id": "22872",
@@ -60687,7 +60687,7 @@
     "id": "22884",
     "name": "Robertson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t434"
   },
   {
     "id": "22885",
@@ -60867,7 +60867,7 @@
     "id": "22916",
     "name": "Muñoz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t110"
   },
   {
     "id": "22917",
@@ -60897,7 +60897,7 @@
     "id": "22921",
     "name": "Trezza",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t526"
   },
   {
     "id": "22922",
@@ -61101,13 +61101,13 @@
     "id": "22957",
     "name": "Dobson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "22958",
     "name": "Blackett-Taylor",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t26"
   },
   {
     "id": "22959",
@@ -61125,13 +61125,13 @@
     "id": "22961",
     "name": "Lawal",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t14"
   },
   {
     "id": "22962",
     "name": "Souici",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22963",
@@ -61143,7 +61143,7 @@
     "id": "22964",
     "name": "Temanfo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "22965",
@@ -61191,13 +61191,13 @@
     "id": "22973",
     "name": "Yriarte",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t240"
   },
   {
     "id": "22975",
     "name": "Bergström",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t387"
   },
   {
     "id": "22976",
@@ -61293,7 +61293,7 @@
     "id": "22991",
     "name": "Mubama",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t326"
   },
   {
     "id": "22993",
@@ -61353,7 +61353,7 @@
     "id": "23002",
     "name": "Beukers",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "23003",
@@ -61371,7 +61371,7 @@
     "id": "23005",
     "name": "Meijster",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t482"
   },
   {
     "id": "23006",
@@ -61587,7 +61587,7 @@
     "id": "23044",
     "name": "Grandi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t612"
   },
   {
     "id": "23045",
@@ -61641,7 +61641,7 @@
     "id": "23054",
     "name": "Balau",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "23055",
@@ -61731,7 +61731,7 @@
     "id": "23070",
     "name": "Pirringuel",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "23071",
@@ -61779,7 +61779,7 @@
     "id": "23078",
     "name": "Ngakoutou",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "23079",
@@ -61827,7 +61827,7 @@
     "id": "23087",
     "name": "Hainaut",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t612"
   },
   {
     "id": "23088",
@@ -61971,7 +61971,7 @@
     "id": "23111",
     "name": "Faticanti",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "23112",
@@ -62031,7 +62031,7 @@
     "id": "23121",
     "name": "Justo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "23122",
@@ -62109,13 +62109,13 @@
     "id": "23134",
     "name": "Leo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t256"
   },
   {
     "id": "23135",
     "name": "Weidmann",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t308"
   },
   {
     "id": "23136",
@@ -62157,7 +62157,7 @@
     "id": "23142",
     "name": "Restes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t62"
   },
   {
     "id": "23143",
@@ -62217,7 +62217,7 @@
     "id": "23152",
     "name": "Logbo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t449"
   },
   {
     "id": "23153",
@@ -62235,7 +62235,7 @@
     "id": "23155",
     "name": "Muñoz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "23156",
@@ -62259,7 +62259,7 @@
     "id": "23159",
     "name": "Murillo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t410"
   },
   {
     "id": "23160",
@@ -62319,7 +62319,7 @@
     "id": "23169",
     "name": "Nduquidi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t607"
   },
   {
     "id": "23170",
@@ -62373,7 +62373,7 @@
     "id": "23178",
     "name": "Boya",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t211"
   },
   {
     "id": "23179",
@@ -62391,19 +62391,19 @@
     "id": "23182",
     "name": "Simonetti",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t554"
   },
   {
     "id": "23183",
     "name": "Ferrante",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "23184",
     "name": "Pinato",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "23185",
@@ -62463,7 +62463,7 @@
     "id": "23194",
     "name": "Rocchetti",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t440"
   },
   {
     "id": "23195",
@@ -62601,7 +62601,7 @@
     "id": "23217",
     "name": "Gent",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t20"
   },
   {
     "id": "23218",
@@ -62619,7 +62619,7 @@
     "id": "23220",
     "name": "Wakeling",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "23221",
@@ -62631,7 +62631,7 @@
     "id": "23222",
     "name": "Sturge",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t261"
   },
   {
     "id": "23223",
@@ -62643,7 +62643,7 @@
     "id": "23224",
     "name": "Hoffmann",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "23225",
@@ -62667,7 +62667,7 @@
     "id": "23228",
     "name": "Revan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "23229",
@@ -62721,7 +62721,7 @@
     "id": "23237",
     "name": "Novoa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t539"
   },
   {
     "id": "23238",
@@ -62745,13 +62745,13 @@
     "id": "23241",
     "name": "Doesburg",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "23242",
     "name": "Godo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t218"
   },
   {
     "id": "23243",
@@ -62823,7 +62823,7 @@
     "id": "23255",
     "name": "van Zwam",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t484"
   },
   {
     "id": "23256",
@@ -62889,7 +62889,7 @@
     "id": "23266",
     "name": "Abdulai",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t146"
   },
   {
     "id": "23267",
@@ -62901,13 +62901,13 @@
     "id": "23268",
     "name": "López",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t105"
   },
   {
     "id": "23269",
     "name": "González de Zarate",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "23270",
@@ -62973,7 +62973,7 @@
     "id": "23280",
     "name": "Nava",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "23281",
@@ -62991,7 +62991,7 @@
     "id": "23283",
     "name": "Amatucci",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t106"
   },
   {
     "id": "23284",
@@ -63111,7 +63111,7 @@
     "id": "23304",
     "name": "Mrezigue",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t250"
   },
   {
     "id": "23305",
@@ -63327,7 +63327,7 @@
     "id": "23340",
     "name": "Núñez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t242"
   },
   {
     "id": "23341",
@@ -63483,7 +63483,7 @@
     "id": "23366",
     "name": "Sfait",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t358"
   },
   {
     "id": "23367",
@@ -63525,7 +63525,7 @@
     "id": "23373",
     "name": "Lowe",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t146"
   },
   {
     "id": "23374",
@@ -63699,7 +63699,7 @@
     "id": "23402",
     "name": "Sonne",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t5"
   },
   {
     "id": "23403",
@@ -63759,7 +63759,7 @@
     "id": "23412",
     "name": "Zogbé",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t218"
   },
   {
     "id": "23413",
@@ -63795,7 +63795,7 @@
     "id": "23418",
     "name": "Murphy",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t229"
   },
   {
     "id": "23419",
@@ -63813,7 +63813,7 @@
     "id": "23421",
     "name": "McConnell",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t10"
   },
   {
     "id": "23422",
@@ -63897,7 +63897,7 @@
     "id": "23691",
     "name": "Donovan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t39"
   },
   {
     "id": "23692",
@@ -63945,7 +63945,7 @@
     "id": "23699",
     "name": "Ozoh",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t26"
   },
   {
     "id": "23700",
@@ -63969,13 +63969,13 @@
     "id": "23703",
     "name": "Lusuardi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t634"
   },
   {
     "id": "23704",
     "name": "Fini",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t519"
   },
   {
     "id": "23705",
@@ -64005,7 +64005,7 @@
     "id": "23709",
     "name": "Whittaker",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t213"
   },
   {
     "id": "23710",
@@ -64071,19 +64071,19 @@
     "id": "23720",
     "name": "Hamilton",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t30"
   },
   {
     "id": "23721",
     "name": "Baptiste",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t39"
   },
   {
     "id": "23722",
     "name": "Kambwala",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t615"
   },
   {
     "id": "23723",
@@ -64095,7 +64095,7 @@
     "id": "23724",
     "name": "Mincarelli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "23725",
@@ -64179,7 +64179,7 @@
     "id": "23738",
     "name": "Echeverri",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t189"
   },
   {
     "id": "23739",
@@ -64209,7 +64209,7 @@
     "id": "23743",
     "name": "Cadamarteri",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "23744",
@@ -64329,7 +64329,7 @@
     "id": "23763",
     "name": "Chávez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t49"
   },
   {
     "id": "23764",
@@ -64383,7 +64383,7 @@
     "id": "23772",
     "name": "Romero",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t116"
   },
   {
     "id": "23773",
@@ -64455,7 +64455,7 @@
     "id": "23784",
     "name": "Santiago",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "23785",
@@ -64473,7 +64473,7 @@
     "id": "23787",
     "name": "Hugill",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t147"
   },
   {
     "id": "23788",
@@ -64485,19 +64485,19 @@
     "id": "23789",
     "name": "Bolk",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "23790",
     "name": "Forson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t616"
   },
   {
     "id": "23791",
     "name": "Santiago",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t481"
   },
   {
     "id": "23792",
@@ -64671,7 +64671,7 @@
     "id": "23820",
     "name": "Nanasi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t383"
   },
   {
     "id": "23823",
@@ -64755,7 +64755,7 @@
     "id": "23837",
     "name": "Katseris",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t51"
   },
   {
     "id": "23838",
@@ -64773,13 +64773,13 @@
     "id": "23841",
     "name": "Chibi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t228"
   },
   {
     "id": "23848",
     "name": "Galvez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t484"
   },
   {
     "id": "23859",
@@ -64827,7 +64827,7 @@
     "id": "23871",
     "name": "Koulierakis",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t80"
   },
   {
     "id": "23872",
@@ -64941,7 +64941,7 @@
     "id": "23893",
     "name": "Matvienko",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t356"
   },
   {
     "id": "23894",
@@ -64971,7 +64971,7 @@
     "id": "23898",
     "name": "Szalai",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t383"
   },
   {
     "id": "23899",
@@ -65091,7 +65091,7 @@
     "id": "23922",
     "name": "Song",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t236"
   },
   {
     "id": "23923",
@@ -65103,13 +65103,13 @@
     "id": "23924",
     "name": "Lee",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t526"
   },
   {
     "id": "23926",
     "name": "Lee",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t236"
   },
   {
     "id": "23928",
@@ -65145,7 +65145,7 @@
     "id": "23933",
     "name": "Romero",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t120"
   },
   {
     "id": "23934",
@@ -65199,7 +65199,7 @@
     "id": "23942",
     "name": "Lepaul",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t59"
   },
   {
     "id": "23943",
@@ -65217,7 +65217,7 @@
     "id": "23945",
     "name": "Chilokoa-Mullen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t18"
   },
   {
     "id": "23946",
@@ -65313,7 +65313,7 @@
     "id": "23961",
     "name": "Dombroski",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "23962",
@@ -65397,7 +65397,7 @@
     "id": "23975",
     "name": "de Rooij",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t114"
   },
   {
     "id": "23976",
@@ -65427,7 +65427,7 @@
     "id": "23980",
     "name": "Hashioka",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t227"
   },
   {
     "id": "23981",
@@ -65511,7 +65511,7 @@
     "id": "23995",
     "name": "Mayor",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t146"
   },
   {
     "id": "23996",
@@ -65535,7 +65535,7 @@
     "id": "23999",
     "name": "Lacximicant",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t527"
   },
   {
     "id": "24000",
@@ -65577,7 +65577,7 @@
     "id": "24006",
     "name": "Ibrahim",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t34"
   },
   {
     "id": "24007",
@@ -65667,7 +65667,7 @@
     "id": "24023",
     "name": "Mitrović",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t244"
   },
   {
     "id": "24024",
@@ -65739,7 +65739,7 @@
     "id": "24035",
     "name": "Hadj Moussa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t307"
   },
   {
     "id": "24036",
@@ -65817,7 +65817,7 @@
     "id": "24049",
     "name": "Luna",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t223"
   },
   {
     "id": "24051",
@@ -65901,7 +65901,7 @@
     "id": "24064",
     "name": "Aramburu",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t270"
   },
   {
     "id": "24065",
@@ -65919,7 +65919,7 @@
     "id": "24067",
     "name": "Yaakobishvili",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t383"
   },
   {
     "id": "24068",
@@ -65931,13 +65931,13 @@
     "id": "24069",
     "name": "Koné",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t218"
   },
   {
     "id": "24070",
     "name": "Lambourde",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "24071",
@@ -66051,7 +66051,7 @@
     "id": "24319",
     "name": "Danns",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t10"
   },
   {
     "id": "24320",
@@ -66117,7 +66117,7 @@
     "id": "24330",
     "name": "Nonge",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t341"
   },
   {
     "id": "24331",
@@ -66213,7 +66213,7 @@
     "id": "24346",
     "name": "Shaparenko",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t356"
   },
   {
     "id": "24347",
@@ -66249,7 +66249,7 @@
     "id": "24352",
     "name": "Valentini",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t539"
   },
   {
     "id": "24353",
@@ -66261,7 +66261,7 @@
     "id": "24354",
     "name": "Hranáč",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t206"
   },
   {
     "id": "24355",
@@ -66297,7 +66297,7 @@
     "id": "24360",
     "name": "Brenes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t242"
   },
   {
     "id": "24361",
@@ -66381,7 +66381,7 @@
     "id": "24374",
     "name": "Cho",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t236"
   },
   {
     "id": "24375",
@@ -66453,7 +66453,7 @@
     "id": "24386",
     "name": "Puerta",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t223"
   },
   {
     "id": "24387",
@@ -66519,7 +66519,7 @@
     "id": "24397",
     "name": "Osman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t215"
   },
   {
     "id": "24398",
@@ -66603,13 +66603,13 @@
     "id": "24463",
     "name": "Peña",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t598"
   },
   {
     "id": "24464",
     "name": "Gueguin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t55"
   },
   {
     "id": "24465",
@@ -66633,7 +66633,7 @@
     "id": "24468",
     "name": "Nzingoula",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t43"
   },
   {
     "id": "24469",
@@ -66735,13 +66735,13 @@
     "id": "24485",
     "name": "Ferrah",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t634"
   },
   {
     "id": "24486",
     "name": "Letono",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t552"
   },
   {
     "id": "24487",
@@ -66783,25 +66783,25 @@
     "id": "24493",
     "name": "Fettal",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t228"
   },
   {
     "id": "24494",
     "name": "Clua",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t610"
   },
   {
     "id": "24495",
     "name": "Rodríguez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t486"
   },
   {
     "id": "24496",
     "name": "Matos",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "24497",
@@ -66819,7 +66819,7 @@
     "id": "24499",
     "name": "Iorpenda",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t41"
   },
   {
     "id": "24500",
@@ -66831,7 +66831,7 @@
     "id": "24501",
     "name": "Sidibé",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "24502",
@@ -66891,7 +66891,7 @@
     "id": "24511",
     "name": "Hatton",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "24512",
@@ -66903,7 +66903,7 @@
     "id": "24513",
     "name": "Rice",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t147"
   },
   {
     "id": "24514",
@@ -66915,7 +66915,7 @@
     "id": "24515",
     "name": "Vata",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "24516",
@@ -67023,13 +67023,13 @@
     "id": "24533",
     "name": "Andersen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t253"
   },
   {
     "id": "24534",
     "name": "Fernandes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t190"
   },
   {
     "id": "24535",
@@ -67143,7 +67143,7 @@
     "id": "24553",
     "name": "Cissè",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t76"
   },
   {
     "id": "24554",
@@ -67191,7 +67191,7 @@
     "id": "24561",
     "name": "Silva",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t695"
   },
   {
     "id": "24562",
@@ -67329,7 +67329,7 @@
     "id": "24585",
     "name": "Uche",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t108"
   },
   {
     "id": "24586",
@@ -67347,7 +67347,7 @@
     "id": "24588",
     "name": "de Graaff",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t352"
   },
   {
     "id": "24590",
@@ -67359,7 +67359,7 @@
     "id": "24591",
     "name": "Doumbia",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "24592",
@@ -67401,7 +67401,7 @@
     "id": "24602",
     "name": "Losada",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t333"
   },
   {
     "id": "24603",
@@ -67419,25 +67419,25 @@
     "id": "24605",
     "name": "Stam",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t350"
   },
   {
     "id": "24606",
     "name": "Heggem",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t66"
   },
   {
     "id": "24607",
     "name": "Zouaoui",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t55"
   },
   {
     "id": "24608",
     "name": "Bretones",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "24609",
@@ -67449,7 +67449,7 @@
     "id": "24610",
     "name": "Molloy",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t140"
   },
   {
     "id": "24611",
@@ -67473,7 +67473,7 @@
     "id": "24614",
     "name": "Sannadi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t103"
   },
   {
     "id": "24615",
@@ -67491,7 +67491,7 @@
     "id": "24617",
     "name": "Wendlinger",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t360"
   },
   {
     "id": "24618",
@@ -67515,13 +67515,13 @@
     "id": "24621",
     "name": "Kalumba",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "24622",
     "name": "Chérif",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t24"
   },
   {
     "id": "24623",
@@ -67533,7 +67533,7 @@
     "id": "24624",
     "name": "Gozálbez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t526"
   },
   {
     "id": "24625",
@@ -67611,7 +67611,7 @@
     "id": "24637",
     "name": "Barreiro",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t189"
   },
   {
     "id": "24638",
@@ -67629,7 +67629,7 @@
     "id": "24640",
     "name": "Doherty",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t143"
   },
   {
     "id": "24641",
@@ -67659,7 +67659,7 @@
     "id": "24645",
     "name": "El Ouazzani",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t228"
   },
   {
     "id": "24646",
@@ -67671,7 +67671,7 @@
     "id": "24647",
     "name": "Helguera",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t217"
   },
   {
     "id": "24648",
@@ -67737,13 +67737,13 @@
     "id": "24658",
     "name": "Williams",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t148"
   },
   {
     "id": "24659",
     "name": "Felici",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t67"
   },
   {
     "id": "24660",
@@ -67815,7 +67815,7 @@
     "id": "24671",
     "name": "Bellemo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "24673",
@@ -67893,7 +67893,7 @@
     "id": "24685",
     "name": "Jesus",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "24686",
@@ -67905,13 +67905,13 @@
     "id": "24687",
     "name": "Palmer-Houlden",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t148"
   },
   {
     "id": "24688",
     "name": "Ferry",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t142"
   },
   {
     "id": "24689",
@@ -68007,7 +68007,7 @@
     "id": "24704",
     "name": "Gudzulic",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t536"
   },
   {
     "id": "24705",
@@ -68043,7 +68043,7 @@
     "id": "24710",
     "name": "Teixeira",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t607"
   },
   {
     "id": "24711",
@@ -68067,7 +68067,7 @@
     "id": "24714",
     "name": "Didden",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t311"
   },
   {
     "id": "24715",
@@ -68097,7 +68097,7 @@
     "id": "24719",
     "name": "Fosso",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t211"
   },
   {
     "id": "24720",
@@ -68205,7 +68205,7 @@
     "id": "24737",
     "name": "Soares",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "24738",
@@ -68295,7 +68295,7 @@
     "id": "24753",
     "name": "Misehouy",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t312"
   },
   {
     "id": "24754",
@@ -68319,7 +68319,7 @@
     "id": "24757",
     "name": "Oyegoke",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t694"
   },
   {
     "id": "24758",
@@ -68355,7 +68355,7 @@
     "id": "24763",
     "name": "Frese",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t93"
   },
   {
     "id": "24764",
@@ -68415,7 +68415,7 @@
     "id": "24773",
     "name": "Abad",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "24774",
@@ -68445,7 +68445,7 @@
     "id": "24778",
     "name": "Muñoz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "24779",
@@ -68523,7 +68523,7 @@
     "id": "24791",
     "name": "Mukau",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t50"
   },
   {
     "id": "24792",
@@ -68541,7 +68541,7 @@
     "id": "24794",
     "name": "Morris",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t30"
   },
   {
     "id": "24795",
@@ -68589,13 +68589,13 @@
     "id": "24802",
     "name": "Koutroumbis",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t148"
   },
   {
     "id": "24803",
     "name": "Sparrow",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t148"
   },
   {
     "id": "24804",
@@ -68613,7 +68613,7 @@
     "id": "24806",
     "name": "Jensen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t312"
   },
   {
     "id": "24807",
@@ -68637,7 +68637,7 @@
     "id": "24810",
     "name": "Rached",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t228"
   },
   {
     "id": "24811",
@@ -68685,7 +68685,7 @@
     "id": "24818",
     "name": "Lima Cardoso",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "24819",
@@ -68709,7 +68709,7 @@
     "id": "24822",
     "name": "Nieuwenhuijs",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "24823",
@@ -68727,7 +68727,7 @@
     "id": "24825",
     "name": "da Silva Moreira",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t201"
   },
   {
     "id": "24826",
@@ -68775,7 +68775,7 @@
     "id": "24833",
     "name": "Currie",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t608"
   },
   {
     "id": "24834",
@@ -68817,13 +68817,13 @@
     "id": "24840",
     "name": "Hayes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t229"
   },
   {
     "id": "24841",
     "name": "Adebisi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t328"
   },
   {
     "id": "24842",
@@ -68901,7 +68901,7 @@
     "id": "24854",
     "name": "Salazar",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t527"
   },
   {
     "id": "24855",
@@ -69027,7 +69027,7 @@
     "id": "24875",
     "name": "Tongya",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "24876",
@@ -69111,7 +69111,7 @@
     "id": "24890",
     "name": "Nassoh",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t312"
   },
   {
     "id": "24891",
@@ -69135,7 +69135,7 @@
     "id": "24894",
     "name": "Vignali",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "24895",
@@ -69225,7 +69225,7 @@
     "id": "24909",
     "name": "Perea",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t223"
   },
   {
     "id": "24910",
@@ -69273,7 +69273,7 @@
     "id": "24917",
     "name": "Dembélé",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t265"
   },
   {
     "id": "24918",
@@ -69291,7 +69291,7 @@
     "id": "24920",
     "name": "Hassan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t141"
   },
   {
     "id": "24921",
@@ -69327,7 +69327,7 @@
     "id": "24926",
     "name": "Correia",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t695"
   },
   {
     "id": "24927",
@@ -69465,7 +69465,7 @@
     "id": "24949",
     "name": "Diop",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "24950",
@@ -69501,7 +69501,7 @@
     "id": "24955",
     "name": "Seghetti",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t496"
   },
   {
     "id": "24956",
@@ -69603,7 +69603,7 @@
     "id": "24972",
     "name": "Cherubini",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t554"
   },
   {
     "id": "24973",
@@ -69651,13 +69651,13 @@
     "id": "24980",
     "name": "San José Cantalejo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "24981",
     "name": "Asano",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t227"
   },
   {
     "id": "24982",
@@ -69705,7 +69705,7 @@
     "id": "24989",
     "name": "Hawkins",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t313"
   },
   {
     "id": "24990",
@@ -69717,7 +69717,7 @@
     "id": "24991",
     "name": "Evina",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t211"
   },
   {
     "id": "24992",
@@ -69885,13 +69885,13 @@
     "id": "25020",
     "name": "Dourado Santiago",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "25021",
     "name": "Collyer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t43"
   },
   {
     "id": "25022",
@@ -69945,7 +69945,7 @@
     "id": "25030",
     "name": "Ekomié",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t619"
   },
   {
     "id": "25031",
@@ -70011,7 +70011,7 @@
     "id": "25041",
     "name": "Dias",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "25042",
@@ -70041,7 +70041,7 @@
     "id": "25046",
     "name": "Sørensen",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t352"
   },
   {
     "id": "25047",
@@ -70101,7 +70101,7 @@
     "id": "25056",
     "name": "Szűcs",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t383"
   },
   {
     "id": "25057",
@@ -70131,7 +70131,7 @@
     "id": "25061",
     "name": "Mbayo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t352"
   },
   {
     "id": "25062",
@@ -70155,7 +70155,7 @@
     "id": "25065",
     "name": "Izeta",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t606"
   },
   {
     "id": "25066",
@@ -70197,7 +70197,7 @@
     "id": "25072",
     "name": "Sina",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t531"
   },
   {
     "id": "25073",
@@ -70245,7 +70245,7 @@
     "id": "25080",
     "name": "Cañizares",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t530"
   },
   {
     "id": "25081",
@@ -70287,7 +70287,7 @@
     "id": "25087",
     "name": "Medina",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t531"
   },
   {
     "id": "25088",
@@ -70299,7 +70299,7 @@
     "id": "25101",
     "name": "Hernández",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "25102",
@@ -70377,7 +70377,7 @@
     "id": "25114",
     "name": "Stephenson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t4"
   },
   {
     "id": "25115",
@@ -70413,7 +70413,7 @@
     "id": "25121",
     "name": "Sierra",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t527"
   },
   {
     "id": "25122",
@@ -70431,7 +70431,7 @@
     "id": "25124",
     "name": "Ferdinan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t508"
   },
   {
     "id": "25125",
@@ -70461,7 +70461,7 @@
     "id": "25129",
     "name": "Adelgaard",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t308"
   },
   {
     "id": "25130",
@@ -70473,7 +70473,7 @@
     "id": "25131",
     "name": "Mbangula",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t66"
   },
   {
     "id": "25132",
@@ -70497,7 +70497,7 @@
     "id": "25135",
     "name": "Amougou",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t62"
   },
   {
     "id": "25136",
@@ -70527,7 +70527,7 @@
     "id": "25140",
     "name": "Sangui",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t121"
   },
   {
     "id": "25142",
@@ -70545,7 +70545,7 @@
     "id": "25144",
     "name": "Tejón",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "25145",
@@ -70581,7 +70581,7 @@
     "id": "25150",
     "name": "Othman",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "25151",
@@ -70593,7 +70593,7 @@
     "id": "25152",
     "name": "Abdallah",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t53"
   },
   {
     "id": "25153",
@@ -70629,7 +70629,7 @@
     "id": "25158",
     "name": "Aguiar Tomich",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "25159",
@@ -70653,7 +70653,7 @@
     "id": "25162",
     "name": "Janse",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t196"
   },
   {
     "id": "25163",
@@ -70791,13 +70791,13 @@
     "id": "25185",
     "name": "Navarro",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "25186",
     "name": "Kanté",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t17"
   },
   {
     "id": "25187",
@@ -70821,7 +70821,7 @@
     "id": "25190",
     "name": "Martín",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t108"
   },
   {
     "id": "25191",
@@ -70875,7 +70875,7 @@
     "id": "25199",
     "name": "Petrasso",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t531"
   },
   {
     "id": "25200",
@@ -70893,7 +70893,7 @@
     "id": "25202",
     "name": "Lawrence",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t618"
   },
   {
     "id": "25203",
@@ -70905,7 +70905,7 @@
     "id": "25204",
     "name": "Castledine",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t30"
   },
   {
     "id": "25205",
@@ -70929,19 +70929,19 @@
     "id": "25208",
     "name": "Abdulhamid",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t49"
   },
   {
     "id": "25209",
     "name": "Leoni",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t10"
   },
   {
     "id": "25210",
     "name": "Santos",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "25211",
@@ -71001,13 +71001,13 @@
     "id": "25220",
     "name": "Domínguez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t64"
   },
   {
     "id": "25221",
     "name": "Scanlon",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t23"
   },
   {
     "id": "25222",
@@ -71067,7 +71067,7 @@
     "id": "25231",
     "name": "Tanaka",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t260"
   },
   {
     "id": "25232",
@@ -71133,7 +71133,7 @@
     "id": "25242",
     "name": "Meghoma",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t13"
   },
   {
     "id": "25243",
@@ -71157,13 +71157,13 @@
     "id": "25246",
     "name": "Stassin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t116"
   },
   {
     "id": "25247",
     "name": "Engels",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t17"
   },
   {
     "id": "25248",
@@ -71289,13 +71289,13 @@
     "id": "25268",
     "name": "Tıknaz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t343"
   },
   {
     "id": "25269",
     "name": "Cissé",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "25270",
@@ -71313,7 +71313,7 @@
     "id": "25272",
     "name": "Abdi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t57"
   },
   {
     "id": "25273",
@@ -71379,7 +71379,7 @@
     "id": "25283",
     "name": "Patrick",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t229"
   },
   {
     "id": "25284",
@@ -71415,7 +71415,7 @@
     "id": "25289",
     "name": "Leroux",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t483"
   },
   {
     "id": "25290",
@@ -71493,7 +71493,7 @@
     "id": "25302",
     "name": "Matanović",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t203"
   },
   {
     "id": "25303",
@@ -71673,7 +71673,7 @@
     "id": "25332",
     "name": "Izzo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t230"
   },
   {
     "id": "25333",
@@ -71697,7 +71697,7 @@
     "id": "25336",
     "name": "Oh",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t236"
   },
   {
     "id": "25337",
@@ -71733,7 +71733,7 @@
     "id": "25342",
     "name": "Fernández",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t205"
   },
   {
     "id": "25343",
@@ -71835,7 +71835,7 @@
     "id": "25359",
     "name": "van der Wilt",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t618"
   },
   {
     "id": "25360",
@@ -71895,7 +71895,7 @@
     "id": "25369",
     "name": "Al Mazyani",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t319"
   },
   {
     "id": "25370",
@@ -71913,7 +71913,7 @@
     "id": "25372",
     "name": "Turner",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t23"
   },
   {
     "id": "25373",
@@ -71943,7 +71943,7 @@
     "id": "25377",
     "name": "Salamon",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t36"
   },
   {
     "id": "25378",
@@ -71955,7 +71955,7 @@
     "id": "25379",
     "name": "Wilson",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t145"
   },
   {
     "id": "25380",
@@ -71973,7 +71973,7 @@
     "id": "25382",
     "name": "Gomis",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t650"
   },
   {
     "id": "25383",
@@ -71991,13 +71991,13 @@
     "id": "25385",
     "name": "González",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t116"
   },
   {
     "id": "25386",
     "name": "Fortuño",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "25387",
@@ -72213,7 +72213,7 @@
     "id": "25422",
     "name": "Beleza",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "25423",
@@ -72345,7 +72345,7 @@
     "id": "25444",
     "name": "Egeli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t28"
   },
   {
     "id": "25445",
@@ -72357,7 +72357,7 @@
     "id": "25446",
     "name": "Zec",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t251"
   },
   {
     "id": "25447",
@@ -72417,7 +72417,7 @@
     "id": "25456",
     "name": "Mikulić",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t150"
   },
   {
     "id": "25457",
@@ -72459,7 +72459,7 @@
     "id": "25464",
     "name": "Baidoo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t34"
   },
   {
     "id": "25465",
@@ -72501,7 +72501,7 @@
     "id": "25471",
     "name": "Belammari",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t228"
   },
   {
     "id": "25472",
@@ -72519,7 +72519,7 @@
     "id": "25474",
     "name": "Soler",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t486"
   },
   {
     "id": "25475",
@@ -72549,7 +72549,7 @@
     "id": "25479",
     "name": "Cepeda",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t481"
   },
   {
     "id": "25480",
@@ -72663,7 +72663,7 @@
     "id": "25498",
     "name": "Ahanor",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t25"
   },
   {
     "id": "25499",
@@ -72687,7 +72687,7 @@
     "id": "25502",
     "name": "Tabibou",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t483"
   },
   {
     "id": "25503",
@@ -72759,7 +72759,7 @@
     "id": "25514",
     "name": "Njie",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t70"
   },
   {
     "id": "25515",
@@ -72837,19 +72837,19 @@
     "id": "25527",
     "name": "Garcés",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t539"
   },
   {
     "id": "25529",
     "name": "Linday",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t316"
   },
   {
     "id": "25531",
     "name": "Šín",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t313"
   },
   {
     "id": "25532",
@@ -72879,13 +72879,13 @@
     "id": "25537",
     "name": "Miculescu",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t358"
   },
   {
     "id": "25538",
     "name": "Sešlar",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t251"
   },
   {
     "id": "25539",
@@ -72915,13 +72915,13 @@
     "id": "25544",
     "name": "Avom",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t51"
   },
   {
     "id": "25545",
     "name": "Yegbe",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t215"
   },
   {
     "id": "25546",
@@ -73059,13 +73059,13 @@
     "id": "25578",
     "name": "Simões",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "25579",
     "name": "van der Werff",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t310"
   },
   {
     "id": "25580",
@@ -73161,7 +73161,7 @@
     "id": "25595",
     "name": "Kayi Sanda",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t326"
   },
   {
     "id": "25596",
@@ -73251,7 +73251,7 @@
     "id": "25610",
     "name": "Otoa",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t71"
   },
   {
     "id": "25611",
@@ -73269,7 +73269,7 @@
     "id": "25613",
     "name": "Salech",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t23"
   },
   {
     "id": "25614",
@@ -73281,13 +73281,13 @@
     "id": "25615",
     "name": "Paton",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t150"
   },
   {
     "id": "25616",
     "name": "King",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t8"
   },
   {
     "id": "25617",
@@ -73329,7 +73329,7 @@
     "id": "25623",
     "name": "Winterburn",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "25624",
@@ -73383,7 +73383,7 @@
     "id": "25632",
     "name": "Bauzà",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "25633",
@@ -73395,13 +73395,13 @@
     "id": "25634",
     "name": "López",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t19"
   },
   {
     "id": "25635",
     "name": "Abajas",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "25636",
@@ -73425,7 +73425,7 @@
     "id": "25639",
     "name": "Guirao",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "25640",
@@ -73437,7 +73437,7 @@
     "id": "25641",
     "name": "Ojeda",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t114"
   },
   {
     "id": "25642",
@@ -73485,13 +73485,13 @@
     "id": "25649",
     "name": "Venturino",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t71"
   },
   {
     "id": "25650",
     "name": "N'Guessan",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "25651",
@@ -73545,7 +73545,7 @@
     "id": "25659",
     "name": "Mouanga",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t55"
   },
   {
     "id": "25660",
@@ -73605,13 +73605,13 @@
     "id": "25669",
     "name": "Bondo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t598"
   },
   {
     "id": "25670",
     "name": "Tavares",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "25671",
@@ -73623,7 +73623,7 @@
     "id": "25672",
     "name": "Oliveira",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t607"
   },
   {
     "id": "25673",
@@ -73773,7 +73773,7 @@
     "id": "25697",
     "name": "Kpakio",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t23"
   },
   {
     "id": "25698",
@@ -73815,7 +73815,7 @@
     "id": "25704",
     "name": "Otegbayo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t40"
   },
   {
     "id": "25705",
@@ -73857,7 +73857,7 @@
     "id": "25711",
     "name": "Bossin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t307"
   },
   {
     "id": "25712",
@@ -73917,7 +73917,7 @@
     "id": "25721",
     "name": "Rodriguez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t615"
   },
   {
     "id": "25722",
@@ -73959,7 +73959,7 @@
     "id": "25728",
     "name": "Nyoni",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t10"
   },
   {
     "id": "25729",
@@ -73983,13 +73983,13 @@
     "id": "25732",
     "name": "Alli",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t426"
   },
   {
     "id": "25733",
     "name": "Gomes",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t190"
   },
   {
     "id": "25734",
@@ -74217,7 +74217,7 @@
     "id": "25771",
     "name": "Bulatović",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t49"
   },
   {
     "id": "25772",
@@ -74253,7 +74253,7 @@
     "id": "25778",
     "name": "Bany",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t43"
   },
   {
     "id": "25779",
@@ -74343,7 +74343,7 @@
     "id": "25794",
     "name": "Alders",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "25795",
@@ -74361,7 +74361,7 @@
     "id": "25797",
     "name": "Scott",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t265"
   },
   {
     "id": "25798",
@@ -74373,7 +74373,7 @@
     "id": "25799",
     "name": "Maranhão",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t532"
   },
   {
     "id": "25800",
@@ -74391,7 +74391,7 @@
     "id": "25802",
     "name": "Carrillo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t219"
   },
   {
     "id": "25803",
@@ -74409,7 +74409,7 @@
     "id": "25805",
     "name": "Vennegoor of Hesselink",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t308"
   },
   {
     "id": "25806",
@@ -74433,7 +74433,7 @@
     "id": "25809",
     "name": "Ariyibi",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "25810",
@@ -74451,7 +74451,7 @@
     "id": "25812",
     "name": "Skjellerup",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t64"
   },
   {
     "id": "25813",
@@ -74481,7 +74481,7 @@
     "id": "25817",
     "name": "Harvie",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t604"
   },
   {
     "id": "25818",
@@ -74703,13 +74703,13 @@
     "id": "25869",
     "name": "Froholdt",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t190"
   },
   {
     "id": "25870",
     "name": "Høgsberg",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t253"
   },
   {
     "id": "25871",
@@ -74925,7 +74925,7 @@
     "id": "25906",
     "name": "Svetlin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t60"
   },
   {
     "id": "25907",
@@ -74955,7 +74955,7 @@
     "id": "25911",
     "name": "Silcott-Duberry",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t212"
   },
   {
     "id": "25912",
@@ -74973,7 +74973,7 @@
     "id": "25914",
     "name": "Tosto",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t200"
   },
   {
     "id": "25915",
@@ -74997,7 +74997,7 @@
     "id": "25918",
     "name": "Ba",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t233"
   },
   {
     "id": "25919",
@@ -75027,13 +75027,13 @@
     "id": "25923",
     "name": "Arribas",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t606"
   },
   {
     "id": "25924",
     "name": "Beitia",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t270"
   },
   {
     "id": "25925",
@@ -75069,7 +75069,7 @@
     "id": "25930",
     "name": "Bodmer",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t449"
   },
   {
     "id": "25931",
@@ -75093,7 +75093,7 @@
     "id": "25934",
     "name": "Cara",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t209"
   },
   {
     "id": "25935",
@@ -75159,7 +75159,7 @@
     "id": "25945",
     "name": "Nsio",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t151"
   },
   {
     "id": "25946",
@@ -75177,13 +75177,13 @@
     "id": "25948",
     "name": "Steur",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t31"
   },
   {
     "id": "25949",
     "name": "Kuhn",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "25950",
@@ -75195,13 +75195,13 @@
     "id": "25951",
     "name": "van Duijn",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t311"
   },
   {
     "id": "25952",
     "name": "Dijkstra",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t198"
   },
   {
     "id": "25953",
@@ -75261,7 +75261,7 @@
     "id": "25962",
     "name": "Vasconcelos",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t207"
   },
   {
     "id": "25963",
@@ -75321,7 +75321,7 @@
     "id": "25972",
     "name": "Nabizada",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t42"
   },
   {
     "id": "25973",
@@ -75339,13 +75339,13 @@
     "id": "25975",
     "name": "Cissé",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t59"
   },
   {
     "id": "25976",
     "name": "Monga",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t41"
   },
   {
     "id": "25978",
@@ -75357,7 +75357,7 @@
     "id": "25979",
     "name": "Morishita",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t3"
   },
   {
     "id": "25980",
@@ -75411,7 +75411,7 @@
     "id": "25999",
     "name": "Matondo",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t121"
   },
   {
     "id": "26000",
@@ -75423,7 +75423,7 @@
     "id": "26001",
     "name": "Díaz",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t199"
   },
   {
     "id": "26002",
@@ -75531,7 +75531,7 @@
     "id": "26019",
     "name": "Zijlstra",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t508"
   },
   {
     "id": "26020",
@@ -75567,13 +75567,13 @@
     "id": "26026",
     "name": "Gomes Rodríguez",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t52"
   },
   {
     "id": "26027",
     "name": "Tape",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t272"
   },
   {
     "id": "26028",
@@ -75603,7 +75603,7 @@
     "id": "26032",
     "name": "Giersthove",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t202"
   },
   {
     "id": "26033",
@@ -75615,7 +75615,7 @@
     "id": "26034",
     "name": "Assis",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t532"
   },
   {
     "id": "26035",
@@ -75813,7 +75813,7 @@
     "id": "26078",
     "name": "Noslin",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t20"
   },
   {
     "id": "26079",
@@ -75855,7 +75855,7 @@
     "id": "26085",
     "name": "Brenner",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t204"
   },
   {
     "id": "26086",
@@ -75885,7 +75885,7 @@
     "id": "26090",
     "name": "Lara dos Santos",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t556"
   },
   {
     "id": "26091",
@@ -75945,7 +75945,7 @@
     "id": "26100",
     "name": "Camara",
     "club": "Not Available in DLS 27",
-    "club_code": "x1"
+    "club_code": "t121"
   },
   {
     "id": "26101",
