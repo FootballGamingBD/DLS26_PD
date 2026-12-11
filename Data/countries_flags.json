@@ -1,0 +1,672 @@
+[
+  {
+    "Country": "Spain",
+    "Code": 0,
+    "File": null
+  },
+  {
+    "Country": "Italy",
+    "Code": 1,
+    "File": "1.png"
+  },
+  {
+    "Country": "Germany",
+    "Code": 2,
+    "File": "2.png"
+  },
+  {
+    "Country": "Netherlands",
+    "Code": 3,
+    "File": "3.png"
+  },
+  {
+    "Country": "Croatia",
+    "Code": 4,
+    "File": "4.png"
+  },
+  {
+    "Country": "Brazil",
+    "Code": 5,
+    "File": "5.png"
+  },
+  {
+    "Country": "Argentina",
+    "Code": 6,
+    "File": "6.png"
+  },
+  {
+    "Country": "Czech Republic",
+    "Code": 7,
+    "File": "7.png"
+  },
+  {
+    "Country": "Portugal",
+    "Code": 8,
+    "File": "8.png"
+  },
+  {
+    "Country": "Turkey",
+    "Code": 9,
+    "File": "9.png"
+  },
+  {
+    "Country": "France",
+    "Code": 10,
+    "File": "10.png"
+  },
+  {
+    "Country": "Russia",
+    "Code": 11,
+    "File": "11.png"
+  },
+  {
+    "Country": "Cameroon",
+    "Code": 12,
+    "File": "12.png"
+  },
+  {
+    "Country": "England",
+    "Code": 13,
+    "File": "13.png"
+  },
+  {
+    "Country": "Scotland",
+    "Code": 14,
+    "File": "14.png"
+  },
+  {
+    "Country": "Greece",
+    "Code": 15,
+    "File": "15.png"
+  },
+  {
+    "Country": "Ghana",
+    "Code": 16,
+    "File": "16.png"
+  },
+  {
+    "Country": "Egypt",
+    "Code": 17,
+    "File": "17.png"
+  },
+  {
+    "Country": "Uruguay",
+    "Code": 18,
+    "File": "18.png"
+  },
+  {
+    "Country": "Ivory Coast",
+    "Code": 19,
+    "File": "19.png"
+  },
+  {
+    "Country": "Mexico",
+    "Code": 20,
+    "File": "20.png"
+  },
+  {
+    "Country": "Paraguay",
+    "Code": 21,
+    "File": "21.png"
+  },
+  {
+    "Country": "Nigeria",
+    "Code": 22,
+    "File": "22.png"
+  },
+  {
+    "Country": "Niger",
+    "Code": 23,
+    "File": "23.png"
+  },
+  {
+    "Country": "United States",
+    "Code": 24,
+    "File": "24.png"
+  },
+  {
+    "Country": "Colombia",
+    "Code": 25,
+    "File": "25.png"
+  },
+  {
+    "Country": "Poland",
+    "Code": 26,
+    "File": "26.png"
+  },
+  {
+    "Country": "Sweden",
+    "Code": 27,
+    "File": "27.png"
+  },
+  {
+    "Country": "Northern Ireland",
+    "Code": 28,
+    "File": "28.png"
+  },
+  {
+    "Country": "Japan",
+    "Code": 29,
+    "File": "29.png"
+  },
+  {
+    "Country": "Morocco",
+    "Code": 30,
+    "File": "30.png"
+  },
+  {
+    "Country": "Ireland",
+    "Code": 31,
+    "File": "31.png"
+  },
+  {
+    "Country": "Australia",
+    "Code": 32,
+    "File": "32.png"
+  },
+  {
+    "Country": "Chile",
+    "Code": 33,
+    "File": "33.png"
+  },
+  {
+    "Country": "Tunisia",
+    "Code": 34,
+    "File": "34.png"
+  },
+  {
+    "Country": "Senegal",
+    "Code": 35,
+    "File": "35.png"
+  },
+  {
+    "Country": "Iran",
+    "Code": 36,
+    "File": "36.png"
+  },
+  {
+    "Country": "Saudi Arabia",
+    "Code": 37,
+    "File": "37.png"
+  },
+  {
+    "Country": "South Korea",
+    "Code": 38,
+    "File": "38.png"
+  },
+  {
+    "Country": "Ecuador",
+    "Code": 39,
+    "File": "39.png"
+  },
+  {
+    "Country": "Wales",
+    "Code": 40,
+    "File": "40.png"
+  },
+  {
+    "Country": "Honduras",
+    "Code": 41,
+    "File": "41.png"
+  },
+  {
+    "Country": "Venezuela",
+    "Code": 42,
+    "File": "42.png"
+  },
+  {
+    "Country": "South Africa",
+    "Code": 43,
+    "File": "43.png"
+  },
+  {
+    "Country": "Costa Rica",
+    "Code": 44,
+    "File": "44.png"
+  },
+  {
+    "Country": "Trinidad and Tobago",
+    "Code": 45,
+    "File": "45.png"
+  },
+  {
+    "Country": "Canada",
+    "Code": 46,
+    "File": "46.png"
+  },
+  {
+    "Country": "China",
+    "Code": 47,
+    "File": "47.png"
+  },
+  {
+    "Country": "Jamaica",
+    "Code": 48,
+    "File": "48.png"
+  },
+  {
+    "Country": "North Korea",
+    "Code": 49,
+    "File": "49.png"
+  },
+  {
+    "Country": "Barbados",
+    "Code": 50,
+    "File": "50.png"
+  },
+  {
+    "Country": "India",
+    "Code": 51,
+    "File": "51.png"
+  },
+  {
+    "Country": "Belgium",
+    "Code": 52,
+    "File": "52.png"
+  },
+  {
+    "Country": "Switzerland",
+    "Code": 53,
+    "File": "53.png"
+  },
+  {
+    "Country": "Denmark",
+    "Code": 54,
+    "File": "54.png"
+  },
+  {
+    "Country": "Bulgaria",
+    "Code": 55,
+    "File": "55.png"
+  },
+  {
+    "Country": "Togo",
+    "Code": 56,
+    "File": "56.png"
+  },
+  {
+    "Country": "Norway",
+    "Code": 57,
+    "File": "57.png"
+  },
+  {
+    "Country": "Slovakia",
+    "Code": 58,
+    "File": "58.png"
+  },
+  {
+    "Country": "Israel",
+    "Code": 59,
+    "File": "59.png"
+  },
+  {
+    "Country": "Ukraine",
+    "Code": 60,
+    "File": "60.png"
+  },
+  {
+    "Country": "Peru",
+    "Code": 61,
+    "File": "61.png"
+  },
+  {
+    "Country": "Mali",
+    "Code": 62,
+    "File": "62.png"
+  },
+  {
+    "Country": "Romania",
+    "Code": 63,
+    "File": "63.png"
+  },
+  {
+    "Country": "Guinea",
+    "Code": 64,
+    "File": "64.png"
+  },
+  {
+    "Country": "Serbia",
+    "Code": 65,
+    "File": "65.png"
+  },
+  {
+    "Country": "Montenegro",
+    "Code": 66,
+    "File": "66.png"
+  },
+  {
+    "Country": "Bosnia",
+    "Code": 67,
+    "File": "67.png"
+  },
+  {
+    "Country": "Iceland",
+    "Code": 68,
+    "File": "68.png"
+  },
+  {
+    "Country": "Algeria",
+    "Code": 69,
+    "File": "69.png"
+  },
+  {
+    "Country": "Hungary",
+    "Code": 70,
+    "File": "70.png"
+  },
+  {
+    "Country": "Albania",
+    "Code": 71,
+    "File": "71.png"
+  },
+  {
+    "Country": "Zaire (Congo)",
+    "Code": 72,
+    "File": "72.png"
+  },
+  {
+    "Country": "Austria",
+    "Code": 73,
+    "File": "73.png"
+  },
+  {
+    "Country": "Finland",
+    "Code": 74,
+    "File": "74.png"
+  },
+  {
+    "Country": "Malta",
+    "Code": 75,
+    "File": "75.png"
+  },
+  {
+    "Country": "Sierra Leone",
+    "Code": 76,
+    "File": "76.png"
+  },
+  {
+    "Country": "Pakistan (CSV: Unknown (77))",
+    "Code": 77,
+    "File": "77.png"
+  },
+  {
+    "Country": "Yugoslavia (CSV: Unknown (78))",
+    "Code": 78,
+    "File": "78.png"
+  },
+  {
+    "Country": "New Zealand",
+    "Code": 79,
+    "File": "79.png"
+  },
+  {
+    "Country": "Georgia",
+    "Code": 80,
+    "File": "80.png"
+  },
+  {
+    "Country": "Grenada (CSV: Unknown (81))",
+    "Code": 81,
+    "File": "81.png"
+  },
+  {
+    "Country": "Macedonia",
+    "Code": 82,
+    "File": "82.png"
+  },
+  {
+    "Country": "Latvia",
+    "Code": 83,
+    "File": "83.png"
+  },
+  {
+    "Country": "Yugoslavia",
+    "Code": 84,
+    "File": "84.png"
+  },
+  {
+    "Country": "Oman",
+    "Code": 85,
+    "File": "85.png"
+  },
+  {
+    "Country": "Slovenia",
+    "Code": 86,
+    "File": "86.png"
+  },
+  {
+    "Country": "Angola (CSV: Unknown (87))",
+    "Code": 87,
+    "File": "87.png"
+  },
+  {
+    "Country": "Belarus",
+    "Code": 88,
+    "File": "88.png"
+  },
+  {
+    "Country": "Lithuania",
+    "Code": 89,
+    "File": "89.png"
+  },
+  {
+    "Country": "Kenya (CSV: Unknown (90))",
+    "Code": 90,
+    "File": "90.png"
+  },
+  {
+    "Country": "Cape Verde",
+    "Code": 91,
+    "File": "91.png"
+  },
+  {
+    "Country": "Guadeloupe / Martinique emblem (CSV: Unknown (92))",
+    "Code": 92,
+    "File": "92.png"
+  },
+  {
+    "Country": "Uganda (CSV: Unknown (93))",
+    "Code": 93,
+    "File": "93.png"
+  },
+  {
+    "Country": "Gabon",
+    "Code": 94,
+    "File": "94.png"
+  },
+  {
+    "Country": "Burkina Faso",
+    "Code": 95,
+    "File": "95.png"
+  },
+  {
+    "Country": "Guatemala",
+    "Code": 96,
+    "File": "96.png"
+  },
+  {
+    "Country": "Liberia",
+    "Code": 97,
+    "File": "97.png"
+  },
+  {
+    "Country": "Bolivia",
+    "Code": 98,
+    "File": "98.png"
+  },
+  {
+    "Country": "Gambia",
+    "Code": 99,
+    "File": "99.png"
+  },
+  {
+    "Country": "Zimbabwe",
+    "Code": 100,
+    "File": "100.png"
+  },
+  {
+    "Country": "El Salvador",
+    "Code": 101,
+    "File": "101.png"
+  },
+  {
+    "Country": "Haiti",
+    "Code": 102,
+    "File": "102.png"
+  },
+  {
+    "Country": "Cuba",
+    "Code": 103,
+    "File": "103.png"
+  },
+  {
+    "Country": "Saint Kitts and Nevis",
+    "Code": 104,
+    "File": "104.png"
+  },
+  {
+    "Country": "Puerto Rico",
+    "Code": 105,
+    "File": "105.png"
+  },
+  {
+    "Country": "Armenia",
+    "Code": 106,
+    "File": "106.png"
+  },
+  {
+    "Country": "Estonia",
+    "Code": 107,
+    "File": "107.png"
+  },
+  {
+    "Country": "Burundi",
+    "Code": 108,
+    "File": "108.png"
+  },
+  {
+    "Country": "Tanzania",
+    "Code": 109,
+    "File": "109.png"
+  },
+  {
+    "Country": "Cyprus",
+    "Code": 110,
+    "File": "110.png"
+  },
+  {
+    "Country": "Moldova",
+    "Code": 111,
+    "File": "111.png"
+  },
+  {
+    "Country": "Faroe Islands",
+    "Code": 112,
+    "File": "112.png"
+  },
+  {
+    "Country": "Kosovo",
+    "Code": 113,
+    "File": "113.png"
+  },
+  {
+    "Country": "Saint Vincent and the Grenadines",
+    "Code": 114,
+    "File": "114.png"
+  },
+  {
+    "Country": "Bermuda",
+    "Code": 115,
+    "File": "115.png"
+  },
+  {
+    "Country": "Syria",
+    "Code": 116,
+    "File": "116.png"
+  },
+  {
+    "Country": "Uzbekistan",
+    "Code": 117,
+    "File": "117.png"
+  },
+  {
+    "Country": "Panama",
+    "Code": 118,
+    "File": "118.png"
+  },
+  {
+    "Country": "Kazakhstan",
+    "Code": 119,
+    "File": "119.png"
+  },
+  {
+    "Country": "San Marino",
+    "Code": 120,
+    "File": "120.png"
+  },
+  {
+    "Country": "DR Congo",
+    "Code": 121,
+    "File": "121.png"
+  },
+  {
+    "Country": "Kuwait",
+    "Code": 122,
+    "File": "122.png"
+  },
+  {
+    "Country": "Liechtenstein",
+    "Code": 123,
+    "File": "123.png"
+  },
+  {
+    "Country": "Azerbaijan",
+    "Code": 124,
+    "File": "124.png"
+  },
+  {
+    "Country": "Luxembourg",
+    "Code": 125,
+    "File": "125.png"
+  },
+  {
+    "Country": "Libya",
+    "Code": 126,
+    "File": "126.png"
+  },
+  {
+    "Country": "Zambia",
+    "Code": 127,
+    "File": "127.png"
+  },
+  {
+    "Country": "Guyana",
+    "Code": 128,
+    "File": "128.png"
+  },
+  {
+    "Country": "Antigua and Barbuda",
+    "Code": 129,
+    "File": "129.png"
+  },
+  {
+    "Country": "Iraq",
+    "Code": 130,
+    "File": "130.png"
+  },
+  {
+    "Country": "Jordan",
+    "Code": 131,
+    "File": "131.png"
+  },
+  {
+    "Country": "Qatar",
+    "Code": 132,
+    "File": "132.png"
+  },
+  {
+    "Country": "Bahrain",
+    "Code": 133,
+    "File": "133.png"
+  }
+]
